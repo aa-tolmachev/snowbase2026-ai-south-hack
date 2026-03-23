@@ -1,0 +1,22 @@
+services:
+  app:
+    build: .
+    container_name: ai-assistant
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./app.log:/app/app.log
+      - ./case_data/context:/app/case_data/context
+      - ./case_data/dialogs.md:/app/case_data/dialogs.md
+    networks:
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.ai-assistant.rule=Host(`team04.south.aitalenthub.ru`)"
+      - "traefik.http.routers.ai-assistant.entrypoints=web"
+      - "traefik.http.services.ai-assistant.loadbalancer.server.port=8000"
+
+networks:
+  traefik:
+    external: true

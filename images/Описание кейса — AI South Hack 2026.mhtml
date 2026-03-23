@@ -1,0 +1,2514 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://dashboard.south.aitalenthub.ru/case
+Subject: =?utf-8?Q?=D0=9E=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5=20=D0=BA=D0=B5?=
+ =?utf-8?Q?=D0=B9=D1=81=D0=B0=20=E2=80=94=20AI=20South=20Hack=202026?=
+Date: Sat, 21 Mar 2026 20:33:12 +0300
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--TEHffXRlpciZjHpGQO0ceIBatOAngrAFj2EdbstvHQ----"
+
+
+------MultipartBoundary--TEHffXRlpciZjHpGQO0ceIBatOAngrAFj2EdbstvHQ----
+Content-Type: text/html
+Content-ID: <frame-11B41CB967AF073B9D8EFB668A6760F4@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dashboard.south.aitalenthub.ru/case
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-8002e646-cbef-489f-a9cf-15a91f28fa42@mhtml.blink" />
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"description" content=3D"AI South Hack 2026 =E2=80=94 Dash=
+board for monitoring hackathon teams building AI strategic decision assista=
+nts">
+    <meta name=3D"keywords" content=3D"AI, South Hack, Hackathon, CAITO, Bi=
+gTechGroup, Dashboard">
+    <meta name=3D"author" content=3D"AI Talent Hub">
+
+    <title>=D0=9E=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BA=D0=B5=D0=
+=B9=D1=81=D0=B0 =E2=80=94 AI South Hack 2026</title>
+
+    <!-- Tailwind CSS CDN -->
+   =20
+
+    <!-- Chart.js CDN -->
+   =20
+
+    <!-- Favicon -->
+    <link rel=3D"icon" type=3D"image/x-icon" href=3D"https://dashboard.sout=
+h.aitalenthub.ru/static/favicon.ico">
+
+    <!-- Custom CSS -->
+    <link rel=3D"stylesheet" href=3D"https://dashboard.south.aitalenthub.ru=
+/static/css/custom.css">
+
+   =20
+</head>
+<body class=3D"bg-gray-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class=3D"bg-white shadow-sm border-b border-gray-200 sticky top-0 =
+z-50 backdrop-blur-sm bg-white/95">
+        <div class=3D"container mx-auto px-4 py-2.5">
+            <div class=3D"flex items-center justify-between">
+                <div class=3D"flex items-center space-x-4">
+                    <a href=3D"https://dashboard.south.aitalenthub.ru/" cla=
+ss=3D"text-base font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg=
+-clip-text text-transparent hover:from-indigo-700 hover:to-purple-700 trans=
+ition">
+                        AI South Hack 2026
+                    </a>
+                </div>
+                <div class=3D"flex items-center space-x-5">
+                    <a href=3D"https://dashboard.south.aitalenthub.ru/case"=
+ class=3D"text-xs font-medium text-gray-600 hover:text-indigo-600 transitio=
+n-colors px-2 py-1 rounded-md hover:bg-gray-50">
+                        Case
+                    </a>
+                    <!-- <a href=3D"/faq" class=3D"text-xs font-medium text=
+-gray-600 hover:text-indigo-600 transition-colors px-2 py-1 rounded-md hove=
+r:bg-gray-50">
+                        FAQ
+                    </a> -->
+                    <a href=3D"https://dashboard.south.aitalenthub.ru/leade=
+rboard" class=3D"text-xs font-medium text-gray-600 hover:text-indigo-600 tr=
+ansition-colors px-2 py-1 rounded-md hover:bg-gray-50">
+                        Leaderboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class=3D"container mx-auto px-4 py-4">
+       =20
+<div class=3D"max-w-4xl mx-auto space-y-6">
+    <!-- Header -->
+    <div class=3D"bg-gradient-to-br from-indigo-900 via-purple-900 to-indig=
+o-800 rounded-xl shadow-lg p-6 text-white">
+        <h1 class=3D"text-2xl font-extrabold tracking-tight">AI-=D0=B0=D1=
+=81=D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BD=D1=82 =D1=81=D1=82=D1=80=D0=B0=D1=
+=82=D0=B5=D0=B3=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D1=85 =D1=80=D0=B5=D1=
+=88=D0=B5=D0=BD=D0=B8=D0=B9</h1>
+        <p class=3D"mt-2 text-indigo-200 text-sm">
+            =D0=9E=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BA=D0=B5=
+=D0=B9=D1=81=D0=B0 =C2=B7 =D0=A5=D0=B0=D0=BA=D0=B0=D1=82=D0=BE=D0=BD AI Sou=
+th Hub 2026 =C2=B7 BigTechGroup
+        </p>
+    </div>
+
+    <!-- Navigation -->
+    <div class=3D"bg-white rounded-xl shadow-sm border border-gray-100 p-4"=
+>
+        <div class=3D"text-xs font-semibold text-gray-500 uppercase trackin=
+g-wider mb-2">=D0=A1=D0=BE=D0=B4=D0=B5=D1=80=D0=B6=D0=B0=D0=BD=D0=B8=D0=B5<=
+/div>
+        <div class=3D"grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+1" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">1. =D0=97=D0=B0=D0=B4=D0=B0=D1=87=D0=B0 =D1=
+=85=D0=B0=D0=BA=D0=B0=D1=82=D0=BE=D0=BD=D0=B0</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+2" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">2. =D0=A7=D1=82=D0=BE =D0=BF=D1=80=D0=BE=D0=
+=B8=D1=81=D1=85=D0=BE=D0=B4=D0=B8=D1=82</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+3" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">3. =D0=9A=D0=B0=D0=BA =D1=83=D1=81=D1=82=D1=
+=80=D0=BE=D0=B5=D0=BD=D0=B0 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D1=
+=8F</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+4" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">4. =D0=9A=D0=BE=D1=80=D0=BF=D0=BE=D1=80=D0=
+=B0=D1=82=D0=B8=D0=B2=D0=BD=D0=B0=D1=8F =D0=BA=D1=83=D0=BB=D1=8C=D1=82=D1=
+=83=D1=80=D0=B0</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+5" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">5. =D0=A0=D0=BE=D0=BB=D0=B8 =D0=B8 =D0=B8=D0=
+=BD=D1=82=D0=B5=D1=80=D0=B5=D1=81=D1=8B</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+6" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">6. AI-=D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=
+=D0=B0=D0=BB=D0=B8=D0=B7=D0=B0=D1=86=D0=B8=D1=8F: =D1=87=D1=82=D0=BE =D1=83=
+=D0=B6=D0=B5 =D0=B5=D1=81=D1=82=D1=8C</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+7" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">7. =D0=9A=D0=B0=D0=BA =D0=BE=D1=86=D0=B5=D0=
+=BD=D0=B8=D0=B2=D0=B0=D1=8E=D1=82=D1=81=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=
+=BD=D0=B8=D1=8F</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+8" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">8. =D0=A1=D1=82=D1=80=D0=B5=D1=81=D1=81-=D1=
+=82=D0=B5=D1=81=D1=82</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+9" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 p=
+y-1 rounded transition-colors">9. =D0=9E=D1=82=D0=BA=D1=80=D1=8B=D1=82=D1=
+=8B=D0=B9 =D1=81=D1=86=D0=B5=D0=BD=D0=B0=D1=80=D0=B8=D0=B9 =D1=81=D1=82=D1=
+=80=D0=B5=D1=81=D1=81-=D1=82=D0=B5=D1=81=D1=82=D0=B0</a>
+            <a href=3D"https://dashboard.south.aitalenthub.ru/case#section-=
+10" class=3D"text-indigo-600 hover:text-indigo-800 hover:bg-indigo-50 px-2 =
+py-1 rounded transition-colors">10. =D0=A2=D1=80=D0=B5=D0=B1=D0=BE=D0=B2=D0=
+=B0=D0=BD=D0=B8=D1=8F =D0=BA API</a>
+            <a href=3D"https://drive.google.com/drive/folders/1HDGYtKUteQpP=
+G52PD-O1fx_HiRK2PFLH?usp=3Ddrive_link" target=3D"_blank" class=3D"text-emer=
+ald-600 hover:text-emerald-800 hover:bg-emerald-50 px-2 py-1 rounded transi=
+tion-colors font-medium">=F0=9F=93=82 =D0=94=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5 =
+=D0=BA=D0=B5=D0=B9=D1=81=D0=B0 (Google Drive)</a>
+        </div>
+    </div>
+
+    <!-- Section 1: =D0=97=D0=B0=D0=B4=D0=B0=D1=87=D0=B0 =D1=85=D0=B0=D0=BA=
+=D0=B0=D1=82=D0=BE=D0=BD=D0=B0 -->
+    <div id=3D"section-1" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">1</span>
+            =D0=97=D0=B0=D0=B4=D0=B0=D1=87=D0=B0 =D1=85=D0=B0=D0=BA=D0=B0=
+=D1=82=D0=BE=D0=BD=D0=B0
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=9D=D1=83=D0=B6=D0=BD=D0=BE =D0=BF=D0=BE=D1=81=D1=82=D1=
+=80=D0=BE=D0=B8=D1=82=D1=8C AI-=D0=B0=D1=81=D1=81=D0=B8=D1=81=D1=82=D0=B5=
+=D0=BD=D1=82=D0=B0, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D1=8B=D0=B9 =D1=83=D0=BC=
+=D0=B5=D0=B5=D1=82 =D0=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D1=82=D1=8C =
+=D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=87=D0=B5=D1=81=D0=BA=D0=
+=B8=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D1=8F =D0=BF=D0=BE=D0=B4 =D0=
+=B4=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5=D0=BC. =D0=9D=D0=B5 =D0=B3=D0=
+=B5=D0=BD=D0=B5=D1=80=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B8=D0=
+=B4=D0=B5=D0=B8, =D0=BD=D0=B5 =D0=BF=D0=B8=D1=81=D0=B0=D1=82=D1=8C =D0=BA=
+=D0=BE=D0=B4 =E2=80=94 =D0=B0 =D0=B7=D0=B0=D0=BD=D1=8F=D1=82=D1=8C =D0=BF=
+=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8E Chief AI &amp; Technology Officer =D0=
+=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8 BigTechGroup =D0=B8 =D0=BD=D0=
+=B5 =D1=81=D0=BB=D0=BE=D0=BC=D0=B0=D1=82=D1=8C=D1=81=D1=8F, =D0=BA=D0=BE=D0=
+=B3=D0=B4=D0=B0 =D1=81=D0=BE =D0=B2=D1=81=D0=B5=D1=85 =D1=81=D1=82=D0=BE=D1=
+=80=D0=BE=D0=BD =D0=BD=D0=B0=D1=87=D0=BD=D1=83=D1=82 =D0=B4=D0=B0=D0=B2=D0=
+=B8=D1=82=D1=8C =D0=BA=D0=BE=D0=BB=D0=BB=D0=B5=D0=B3=D0=B8 =D1=81 =D0=BA=D0=
+=BE=D0=BD=D1=84=D0=BB=D0=B8=D0=BA=D1=82=D1=83=D1=8E=D1=89=D0=B8=D0=BC=D0=B8=
+ =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=B5=D1=81=D0=B0=D0=BC=D0=B8.</p>
+            <p>=D0=90=D1=81=D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BD=D1=82 =D1=
+=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=B5=D1=82 =D0=B2 =D0=B4=D0=B8=D0=B0=D0=
+=BB=D0=BE=D0=B3=D0=B5: =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=
+=82=D0=B5=D0=BB=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=91=D1=82 =D0=B2=D0=BE=D0=
+=BF=D1=80=D0=BE=D1=81=D1=8B, =D0=BF=D0=BE=D0=B4=D0=BA=D0=B8=D0=B4=D1=8B=D0=
+=B2=D0=B0=D0=B5=D1=82 =D0=BD=D0=BE=D0=B2=D1=8B=D0=B5 =D0=B2=D0=B2=D0=BE=D0=
+=B4=D0=BD=D1=8B=D0=B5, =D0=BC=D0=B5=D0=BD=D1=8F=D0=B5=D1=82 =D1=83=D1=81=D0=
+=BB=D0=BE=D0=B2=D0=B8=D1=8F =E2=80=94 =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=
+=D0=B0 =D0=B4=D0=B5=D1=80=D0=B6=D0=B8=D1=82 =D0=BA=D0=BE=D0=BD=D1=82=D0=B5=
+=D0=BA=D1=81=D1=82, =D0=BF=D0=B5=D1=80=D0=B5=D1=81=D1=87=D0=B8=D1=82=D1=8B=
+=D0=B2=D0=B0=D0=B5=D1=82 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D1=81=D1=82=
+=D0=B2=D0=B8=D1=8F =D0=B8 =D0=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D1=8F=D0=B5=
+=D1=82 =D0=BB=D0=BE=D0=B3=D0=B8=D0=BA=D1=83. =D0=9D=D0=B5 =C2=AB=D0=BE=D1=
+=82=D0=B2=D0=B5=D1=87=D0=B0=D0=B5=D1=82 =D0=BD=D0=B0 =D0=B2=D0=BE=D0=BF=D1=
+=80=D0=BE=D1=81=D1=8B=C2=BB, =D0=B0 =D1=83=D0=B4=D0=B5=D1=80=D0=B6=D0=B8=D0=
+=B2=D0=B0=D0=B5=D1=82 =D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=
+=87=D0=B5=D1=81=D0=BA=D1=83=D1=8E =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=
+=8E =D0=B2 =D1=80=D0=B5=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=BC =D0=B2=D1=80=D0=
+=B5=D0=BC=D0=B5=D0=BD=D0=B8.</p>
+            <p class=3D"font-medium text-gray-800">=D0=9A=D0=BE=D0=BD=D0=BA=
+=D1=80=D0=B5=D1=82=D0=BD=D0=BE: =D0=B0=D1=81=D1=81=D0=B8=D1=81=D1=82=D0=B5=
+=D0=BD=D1=82 =D0=B4=D0=BE=D0=BB=D0=B6=D0=B5=D0=BD</p>
+            <ul class=3D"list-disc list-inside space-y-1 ml-2 text-gray-600=
+">
+                <li>=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D1=82=D1=8C =D1=81=
+ =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC=D0=B8 =D0=BA=D0=B5=D0=B9=D1=81=D0=B0 =
+=E2=80=94 =D1=86=D0=B8=D1=84=D1=80=D0=B0=D0=BC=D0=B8, =D0=BC=D0=B5=D1=82=D1=
+=80=D0=B8=D0=BA=D0=B0=D0=BC=D0=B8, =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=B8=D1=
+=87=D0=B5=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8</li>
+                <li>=D1=83=D1=87=D0=B8=D1=82=D1=8B=D0=B2=D0=B0=D1=82=D1=8C,=
+ =D1=87=D0=B5=D0=B3=D0=BE =D1=85=D0=BE=D1=87=D0=B5=D1=82 =D0=BA=D0=B0=D0=B6=
+=D0=B4=D0=B0=D1=8F =D1=80=D0=BE=D0=BB=D1=8C =D0=B8 =D0=BF=D0=BE=D1=87=D0=B5=
+=D0=BC=D1=83 =D1=8D=D1=82=D0=B8 =D0=B6=D0=B5=D0=BB=D0=B0=D0=BD=D0=B8=D1=8F =
+=D0=BF=D1=80=D0=BE=D1=82=D0=B8=D0=B2=D0=BE=D1=80=D0=B5=D1=87=D0=B0=D1=82 =
+=D0=B4=D1=80=D1=83=D0=B3 =D0=B4=D1=80=D1=83=D0=B3=D1=83</li>
+                <li>=D0=B0=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B8=D1=80=D0=BE=
+=D0=B2=D0=B0=D1=82=D1=8C =D1=81=D0=BE=D1=81=D1=82=D0=BE=D1=8F=D0=BD=D0=B8=
+=D0=B5 =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8, =D0=B8=D0=BD=D1=84=D1=80=D0=B0=
+=D1=81=D1=82=D1=80=D1=83=D0=BA=D1=82=D1=83=D1=80=D1=8B, =D1=84=D0=B8=D0=BD=
+=D0=B0=D0=BD=D1=81=D1=8B =D0=B8 =D1=80=D0=B5=D0=B3=D1=83=D0=BB=D1=8F=D1=82=
+=D0=BE=D1=80=D0=BD=D1=8B=D0=B5 =D1=80=D0=B8=D1=81=D0=BA=D0=B8</li>
+                <li>=D1=8F=D0=B2=D0=BD=D0=BE =D1=84=D0=B8=D0=BA=D1=81=D0=B8=
+=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C, =D0=BD=D0=B0 =D0=BA=D0=B0=D0=BA=D0=B8=
+=D1=85 =D0=B4=D0=BE=D0=BF=D1=83=D1=89=D0=B5=D0=BD=D0=B8=D1=8F=D1=85 =D1=81=
+=D1=82=D1=80=D0=BE=D0=B8=D1=82=D1=81=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=
+=D0=B8=D0=B5</li>
+                <li>=D0=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D1=8F=D1=82=D1=8C =
+=D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D1=87=D0=B5=D1=80=D0=B5=D0=B7 =
+=D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA=D0=B8 =D0=B8 =D0=BF=D0=BE=D1=81=D0=BB=
+=D0=B5=D0=B4=D1=81=D1=82=D0=B2=D0=B8=D1=8F =E2=80=94 =D0=BD=D0=B5 =D1=87=D0=
+=B5=D1=80=D0=B5=D0=B7 =C2=AB=D0=BC=D0=BD=D0=B5 =D0=BA=D0=B0=D0=B6=D0=B5=D1=
+=82=D1=81=D1=8F=C2=BB</li>
+            </ul>
+            <p>=D0=A2=D0=B5=D1=85=D0=BD=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=
+=D0=B9 =D1=81=D1=82=D0=B5=D0=BA =E2=80=94 =D0=BD=D0=B0 =D1=83=D1=81=D0=BC=
+=D0=BE=D1=82=D1=80=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=
+=D0=B4=D1=8B. =D0=A1=D0=BE=D0=B1=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=
+=D0=B9 =D0=BA=D0=BE=D0=B4, =D0=B0=D0=B3=D0=B5=D0=BD=D1=82=D0=BD=D1=8B=D0=B5=
+ =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D1=8B, workflow, =D0=B3=D0=B8=D0=B1=
+=D1=80=D0=B8=D0=B4 =E2=80=94 =D0=B1=D0=B5=D0=B7 =D0=BE=D0=B3=D1=80=D0=B0=D0=
+=BD=D0=B8=D1=87=D0=B5=D0=BD=D0=B8=D0=B9. =D0=98=D0=BD=D1=84=D1=80=D0=B0=D1=
+=81=D1=82=D1=80=D1=83=D0=BA=D1=82=D1=83=D1=80=D0=B0 Cloud.ru, =D0=B4=D0=BE=
+=D1=81=D1=82=D1=83=D0=BF =D0=BA Claude Code Pro =E2=80=94 =D0=BF=D1=80=D0=
+=B5=D0=B4=D0=BE=D1=81=D1=82=D0=B0=D0=B2=D0=BB=D1=8F=D0=B5=D1=82=D1=81=D1=8F=
+ =D0=BE=D1=80=D0=B3=D0=B0=D0=BD=D0=B8=D0=B7=D0=B0=D1=82=D0=BE=D1=80=D0=B0=
+=D0=BC=D0=B8.</p>
+            <p>=D0=94=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5 =D0=BA=D0=B5=D0=B9=D1=
+=81=D0=B0 =D0=BE=D0=B4=D0=B8=D0=BD=D0=B0=D0=BA=D0=BE=D0=B2=D1=8B =D0=B4=D0=
+=BB=D1=8F =D0=B2=D1=81=D0=B5=D1=85 =D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4 =D0=
+=B8 =D0=BD=D0=B5 =D0=BC=D0=B5=D0=BD=D1=8F=D1=8E=D1=82=D1=81=D1=8F. =D0=9D=
+=D0=BE =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=BF=D1=80=D0=B5=D1=82=D0=B8=D1=80=
+=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=
+=D0=BD=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D0=B5=
+=D0=BA=D1=81=D1=82, =D1=84=D0=BE=D1=80=D0=BC=D1=83=D0=BB=D0=B8=D1=80=D0=BE=
+=D0=B2=D0=B0=D1=82=D1=8C =D0=B4=D0=BE=D0=BF=D1=83=D1=89=D0=B5=D0=BD=D0=B8=
+=D1=8F =D0=B8 =D0=B2=D1=8B=D1=81=D1=82=D1=80=D0=B0=D0=B8=D0=B2=D0=B0=D1=82=
+=D1=8C =D0=BB=D0=BE=D0=B3=D0=B8=D0=BA=D1=83 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=
+=D1=82=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9 =D0=BC=D0=BE=
+=D0=B6=D0=BD=D0=BE =D0=BF=D0=BE-=D1=80=D0=B0=D0=B7=D0=BD=D0=BE=D0=BC=D1=83.=
+ =D0=9D=D0=B0 =D0=BF=D0=B8=D1=82=D1=87=D0=B8=D0=BD=D0=B3=D0=B5 =D0=BF=D1=80=
+=D0=B8=D0=B4=D1=91=D1=82=D1=81=D1=8F =D0=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=
+=D0=B8=D1=82=D1=8C, =D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D0=B8=D0=BC=D0=B5=D0=BD=
+=D0=BD=D0=BE =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=BF=D1=80=D0=B5=D1=82=D0=B0=
+=D1=86=D0=B8=D0=B8 =D0=B1=D1=8B=D0=BB=D0=B8 =D1=81=D0=B4=D0=B5=D0=BB=D0=B0=
+=D0=BD=D1=8B =E2=80=94 =D0=B8 =D0=BF=D0=BE=D1=87=D0=B5=D0=BC=D1=83.</p>
+        </div>
+    </div>
+
+    <!-- Section 2: =D0=A7=D1=82=D0=BE =D0=BF=D1=80=D0=BE=D0=B8=D1=81=D1=85=
+=D0=BE=D0=B4=D0=B8=D1=82 -->
+    <div id=3D"section-2" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">2</span>
+            =D0=A7=D1=82=D0=BE =D0=BF=D1=80=D0=BE=D0=B8=D1=81=D1=85=D0=BE=
+=D0=B4=D0=B8=D1=82
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=9C=D0=B0=D1=80=D1=82 2026 =D0=B3=D0=BE=D0=B4=D0=B0. BigT=
+echGroup =D0=B4=D0=B2=D0=B0 =D0=B3=D0=BE=D0=B4=D0=B0 =D1=82=D0=B5=D1=81=D1=
+=82=D0=B8=D1=80=D1=83=D0=B5=D1=82 AI-=D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=
+=D1=83 =D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B0=
+=D1=86=D0=B8=D0=B8 =E2=80=94 =D1=80=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=D0=
+=B4=D0=B0=D1=86=D0=B8=D0=B8 =D1=82=D0=BE=D0=B2=D0=B0=D1=80=D0=BE=D0=B2, =D0=
+=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D0=
+=BF=D1=80=D0=B5=D0=B4=D0=BB=D0=BE=D0=B6=D0=B5=D0=BD=D0=B8=D1=8F, =D1=83=D0=
+=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BB=D0=BE=D1=8F=D0=
+=BB=D1=8C=D0=BD=D0=BE=D1=81=D1=82=D1=8C=D1=8E. =D0=9F=D0=B8=D0=BB=D0=BE=D1=
+=82 =D0=B4=D0=B0=D0=BB =D0=B8=D0=B7=D0=BC=D0=B5=D1=80=D0=B8=D0=BC=D1=8B=D0=
+=B9 =D1=8D=D1=84=D1=84=D0=B5=D0=BA=D1=82, =D0=BE=D0=BD=D0=BB=D0=B0=D0=B9=D0=
+=BD-=D0=B2=D1=8B=D1=80=D1=83=D1=87=D0=BA=D0=B0 =D1=80=D0=B0=D1=81=D1=82=D1=
+=91=D1=82, =D1=81=D0=BE=D0=B2=D0=B5=D1=82 =D0=B4=D0=B8=D1=80=D0=B5=D0=BA=D1=
+=82=D0=BE=D1=80=D0=BE=D0=B2 =D1=85=D0=BE=D1=87=D0=B5=D1=82 =D0=BC=D0=B0=D1=
+=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=
+=8D=D1=82=D0=BE =D0=BD=D0=B0 =D0=B2=D1=81=D1=8E =D1=81=D1=82=D1=80=D0=B0=D0=
+=BD=D1=83.</p>
+            <p>=D0=97=D0=B2=D1=83=D1=87=D0=B8=D1=82 =D0=BA=D0=B0=D0=BA =D1=
+=83=D1=81=D0=BF=D0=B5=D1=85. =D0=9D=D0=BE =D0=B5=D1=81=D1=82=D1=8C =D0=BD=
+=D1=8E=D0=B0=D0=BD=D1=81: =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D1=8C =D0=B4=D0=B5=
+=D0=B3=D1=80=D0=B0=D0=B4=D0=B8=D1=80=D1=83=D0=B5=D1=82. =D0=98=D0=BD=D1=84=
+=D1=80=D0=B0=D1=81=D1=82=D1=80=D1=83=D0=BA=D1=82=D1=83=D1=80=D0=B0 =D1=83=
+=D0=B6=D0=B5 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=B5=D1=82 =D0=BD=D0=B0 =
+=D0=BF=D1=80=D0=B5=D0=B4=D0=B5=D0=BB=D0=B5. =D0=91=D1=8E=D0=B4=D0=B6=D0=B5=
+=D1=82 =D0=BD=D0=B0 =D1=80=D0=B0=D1=81=D1=88=D0=B8=D1=80=D0=B5=D0=BD=D0=B8=
+=D0=B5 =D1=83=D1=80=D0=B5=D0=B7=D0=B0=D0=BD. =D0=AE=D1=80=D0=B8=D1=81=D1=82=
+=D1=8B =D0=BF=D1=80=D0=B5=D0=B4=D1=83=D0=BF=D1=80=D0=B5=D0=B6=D0=B4=D0=B0=
+=D1=8E=D1=82 =D0=BF=D1=80=D0=BE 152-=D0=A4=D0=97. =D0=90 =D0=BE=D0=BF=D0=B5=
+=D1=80=D0=B0=D1=86=D0=B8=D0=BE=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B1=D0=BB=D0=BE=
+=D0=BA =D1=82=D0=B8=D1=85=D0=BE =D0=BF=D0=B0=D0=BD=D0=B8=D0=BA=D1=83=D0=B5=
+=D1=82 =E2=80=94 =D0=BB=D0=BE=D0=B3=D0=B8=D1=81=D1=82=D0=B8=D0=BA=D0=B0 =D0=
+=BD=D0=B5 =D0=B2=D1=8B=D0=B2=D0=B5=D0=B7=D0=B5=D1=82 =D1=80=D0=BE=D1=81=D1=
+=82 =D0=BE=D0=BD=D0=BB=D0=B0=D0=B9=D0=BD-=D0=B7=D0=B0=D0=BA=D0=B0=D0=B7=D0=
+=BE=D0=B2 =D0=B1=D0=B5=D0=B7 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D1=81=D1=
+=82=D0=B2=D0=B8=D0=B9 =D0=B4=D0=BB=D1=8F =D0=BF=D0=BE=D0=BB=D0=BE=D0=BA.</p=
+>
+            <p>=D0=A2=D0=B8=D0=BF=D0=B8=D1=87=D0=BD=D0=B0=D1=8F =D1=81=D0=
+=B8=D1=82=D1=83=D0=B0=D1=86=D0=B8=D1=8F, =D0=BA=D0=BE=D0=B3=D0=B4=D0=B0 =D0=
+=BD=D0=B0 =D1=83=D1=80=D0=BE=D0=B2=D0=BD=D0=B5 =D1=81=D0=BE=D0=B2=D0=B5=D1=
+=89=D0=B0=D0=BD=D0=B8=D1=8F =D0=B2=D1=81=D1=91 =D0=B2=D1=8B=D0=B3=D0=BB=D1=
+=8F=D0=B4=D0=B8=D1=82 =D0=BA=D0=B0=D0=BA =C2=AB=D0=BD=D0=B0=D0=B4=D0=BE =D0=
+=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=
+=D1=8C=C2=BB, =D0=B0 =D0=BD=D0=B0 =D1=83=D1=80=D0=BE=D0=B2=D0=BD=D0=B5 =D1=
+=86=D0=B8=D1=84=D1=80 =E2=80=94 =C2=AB=D0=BF=D0=BE=D0=B4=D0=BE=D0=B6=D0=B4=
+=D0=B8=D1=82=D0=B5, =D0=B4=D0=B0=D0=B2=D0=B0=D0=B9=D1=82=D0=B5 =D0=BF=D0=BE=
+=D1=81=D1=87=D0=B8=D1=82=D0=B0=D0=B5=D0=BC=C2=BB.</p>
+            <div class=3D"bg-amber-50 border border-amber-200 rounded-lg p-=
+4 mt-2">
+                <p class=3D"font-medium text-gray-800 mb-2">=D0=A1=D0=BE=D0=
+=B2=D0=B5=D1=82 =D0=B4=D0=B8=D1=80=D0=B5=D0=BA=D1=82=D0=BE=D1=80=D0=BE=D0=
+=B2 =D0=B4=D0=B0=D1=91=D1=82 14 =D0=B4=D0=BD=D0=B5=D0=B9. =D0=92=D0=B0=D1=
+=80=D0=B8=D0=B0=D0=BD=D1=82=D1=8B =D0=BD=D0=B0 =D1=81=D1=82=D0=BE=D0=BB=D0=
+=B5:</p>
+                <ul class=3D"list-disc list-inside space-y-1 ml-2 text-gray=
+-700">
+                    <li>=D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=
+=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=81=D0=B5=D0=B9=D1=87=D0=B0=D1=81</li>
+                    <li>=D0=BE=D1=82=D0=BB=D0=BE=D0=B6=D0=B8=D1=82=D1=8C =
+=D0=B7=D0=B0=D0=BF=D1=83=D1=81=D0=BA</li>
+                    <li>=D0=BE=D1=81=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=B8=D1=
+=82=D1=8C =D0=BF=D1=80=D0=BE=D0=B5=D0=BA=D1=82</li>
+                    <li>=D0=BF=D1=80=D0=B5=D0=B4=D0=BB=D0=BE=D0=B6=D0=B8=D1=
+=82=D1=8C =D1=87=D1=82=D0=BE-=D1=82=D0=BE =D1=81=D0=B2=D0=BE=D1=91</li>
+                </ul>
+            </div>
+            <p>=D0=A0=D0=BE=D0=BB=D1=8C, =D0=B2 =D0=BA=D0=BE=D1=82=D0=BE=D1=
+=80=D0=BE=D0=B9 =D0=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D0=B5=D1=82=D1=
+=81=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =E2=80=94 <span class=
+=3D"font-semibold text-indigo-700">Chief AI &amp; Technology Officer</span>=
+. =D0=9D=D0=B5 CEO, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D0=BE=D0=BC=D1=83 =D0=BD=
+=D1=83=D0=B6=D0=B5=D0=BD =D1=80=D0=BE=D1=81=D1=82. =D0=9D=D0=B5 CFO, =D0=BA=
+=D0=BE=D1=82=D0=BE=D1=80=D0=BE=D0=BC=D1=83 =D0=BD=D1=83=D0=B6=D0=BD=D0=B0 =
+=D0=BE=D0=BA=D1=83=D0=BF=D0=B0=D0=B5=D0=BC=D0=BE=D1=81=D1=82=D1=8C. =D0=A7=
+=D0=B5=D0=BB=D0=BE=D0=B2=D0=B5=D0=BA =D0=BF=D0=BE=D1=81=D0=B5=D1=80=D0=B5=
+=D0=B4=D0=B8=D0=BD=D0=B5, =D1=83 =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D0=BE=D0=B3=
+=D0=BE =D0=B5=D1=81=D1=82=D1=8C =D0=B8 =D1=82=D0=B5=D1=85=D0=BD=D0=B8=D1=87=
+=D0=B5=D1=81=D0=BA=D0=B8=D0=B5 =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5, =D0=B8=
+ =D0=BF=D0=BE=D0=BD=D0=B8=D0=BC=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B1=D0=B8=D0=B7=
+=D0=BD=D0=B5=D1=81=D0=B0 =E2=80=94 =D0=B8 =D0=B8=D0=BC=D0=B5=D0=BD=D0=BD=D0=
+=BE =D0=BF=D0=BE=D1=8D=D1=82=D0=BE=D0=BC=D1=83 =D0=BD=D0=B8=D0=BA=D0=B0=D0=
+=BA=D0=BE=D0=B9 =D0=B2=D0=BE=D0=B7=D0=BC=D0=BE=D0=B6=D0=BD=D0=BE=D1=81=D1=
+=82=D0=B8 =D1=81=D0=BF=D1=80=D1=8F=D1=82=D0=B0=D1=82=D1=8C=D1=81=D1=8F =D0=
+=B7=D0=B0 =D1=87=D1=83=D0=B6=D0=BE=D0=B5 =D0=BC=D0=BD=D0=B5=D0=BD=D0=B8=D0=
+=B5.</p>
+        </div>
+    </div>
+
+    <!-- Section 3: =D0=9A=D0=B0=D0=BA =D1=83=D1=81=D1=82=D1=80=D0=BE=D0=B5=
+=D0=BD=D0=B0 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D1=8F -->
+    <div id=3D"section-3" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">3</span>
+            =D0=9A=D0=B0=D0=BA =D1=83=D1=81=D1=82=D1=80=D0=BE=D0=B5=D0=BD=
+=D0=B0 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D1=8F
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>BigTechGroup =E2=80=94 =D0=B2=D0=B5=D1=80=D1=82=D0=B8=D0=BA=
+=D0=B0=D0=BB=D1=8C=D0=BD=D0=B0=D1=8F =D1=81=D1=82=D1=80=D1=83=D0=BA=D1=82=
+=D1=83=D1=80=D0=B0 =D1=81 =D0=B6=D1=91=D1=81=D1=82=D0=BA=D0=BE=D0=B9 =D1=81=
+=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D0=BE=D0=B9 KPI. =D0=A1=D1=82=D1=80=D0=B0=D1=
+=82=D0=B5=D0=B3=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B5 =D1=80=D0=B5=D1=
+=88=D0=B5=D0=BD=D0=B8=D1=8F =D0=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D1=
+=8E=D1=82=D1=81=D1=8F =D0=BD=D0=B0=D0=B2=D0=B5=D1=80=D1=85=D1=83, =D0=BE=D0=
+=BF=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=BE=D0=BD=D0=BD=D0=B0=D1=8F =D0=BE=D1=
+=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D0=BE=D1=81=D1=82=
+=D1=8C =D1=80=D0=B0=D1=81=D0=BF=D1=80=D0=B5=D0=B4=D0=B5=D0=BB=D0=B5=D0=BD=
+=D0=B0 =D0=BF=D0=BE =D1=84=D1=83=D0=BD=D0=BA=D1=86=D0=B8=D1=8F=D0=BC. =D0=
+=9A=D0=B0=D0=B6=D0=B4=D1=8B=D0=B9 =D0=B4=D0=B5=D0=BF=D0=B0=D1=80=D1=82=D0=
+=B0=D0=BC=D0=B5=D0=BD=D1=82 =D0=B6=D0=B8=D0=B2=D1=91=D1=82 =D0=B2 =D1=81=D0=
+=B2=D0=BE=D1=91=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=83=D1=80=D0=B5 =D0=BF=D0=
+=BE=D0=BA=D0=B0=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 =D0=B8 =D0=B7=D0=
+=B0=D1=89=D0=B8=D1=89=D0=B0=D0=B5=D1=82 =D0=B5=D0=B3=D0=BE =D0=BA=D0=B0=D0=
+=BA =D0=BC=D0=BE=D0=B6=D0=B5=D1=82.</p>
+            <p class=3D"font-medium text-gray-800">=D0=92=D1=81=D1=8F =D1=
+=8D=D0=BA=D0=BE=D0=BD=D0=BE=D0=BC=D0=B8=D0=BA=D0=B0 =D0=BA=D0=BE=D0=BC=D0=
+=BF=D0=B0=D0=BD=D0=B8=D0=B8 =D0=BA=D1=80=D1=83=D1=82=D0=B8=D1=82=D1=81=D1=
+=8F =D0=B2=D0=BE=D0=BA=D1=80=D1=83=D0=B3 =D0=BD=D0=B5=D1=81=D0=BA=D0=BE=D0=
+=BB=D1=8C=D0=BA=D0=B8=D1=85 =D0=B2=D0=B7=D0=B0=D0=B8=D0=BC=D0=BE=D1=81=D0=
+=B2=D1=8F=D0=B7=D0=B0=D0=BD=D0=BD=D1=8B=D1=85 =D0=BC=D0=B5=D1=82=D1=80=D0=
+=B8=D0=BA:</p>
+            <div class=3D"grid grid-cols-2 sm:grid-cols-3 gap-2 mt-1">
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=9E=D0=B1=D0=BE=D1=80=D0=B0=D1=87=D0=
+=B8=D0=B2=D0=B0=D0=B5=D0=BC=D0=BE=D1=81=D1=82=D1=8C =D1=82=D0=BE=D0=B2=D0=
+=B0=D1=80=D0=BD=D1=8B=D1=85 =D0=B7=D0=B0=D0=BF=D0=B0=D1=81=D0=BE=D0=B2</div=
+>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">On-shelf availability</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=A3=D1=80=D0=BE=D0=B2=D0=B5=D0=BD=D1=
+=8C =D1=81=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B9</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=92=D0=B0=D0=BB=D0=BE=D0=B2=D0=B0=D1=
+=8F =D0=BC=D0=B0=D1=80=D0=B6=D0=B0</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">EBITDA</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">Cash-flow</div>
+            </div>
+            <p>=D0=A5=D0=B8=D1=82=D1=80=D0=BE=D1=81=D1=82=D1=8C =D0=B2 =D1=
+=82=D0=BE=D0=BC, =D1=87=D1=82=D0=BE =D1=8D=D1=82=D0=B8 =D0=BC=D0=B5=D1=82=
+=D1=80=D0=B8=D0=BA=D0=B8 =D0=BA=D0=BE=D0=BD=D1=84=D0=BB=D0=B8=D0=BA=D1=82=
+=D1=83=D1=8E=D1=82 =D0=BC=D0=B5=D0=B6=D0=B4=D1=83 =D1=81=D0=BE=D0=B1=D0=BE=
+=D0=B9. =D0=A5=D0=BE=D1=87=D0=B5=D1=88=D1=8C =D0=BF=D0=BE=D0=B4=D0=BD=D1=8F=
+=D1=82=D1=8C =D0=B4=D0=BE=D1=81=D1=82=D1=83=D0=BF=D0=BD=D0=BE=D1=81=D1=82=
+=D1=8C =D1=82=D0=BE=D0=B2=D0=B0=D1=80=D0=B0 =E2=80=94 =D1=80=D0=B0=D1=81=D1=
+=82=D1=83=D1=82 =D0=B7=D0=B0=D0=BF=D0=B0=D1=81=D1=8B, =D0=BF=D0=B0=D0=B4=D0=
+=B0=D0=B5=D1=82 =D0=BE=D0=B1=D0=BE=D1=80=D0=B0=D1=87=D0=B8=D0=B2=D0=B0=D0=
+=B5=D0=BC=D0=BE=D1=81=D1=82=D1=8C. =D0=90=D0=B3=D1=80=D0=B5=D1=81=D1=81=D0=
+=B8=D0=B2=D0=BD=D0=BE =D1=80=D0=B5=D0=B6=D0=B5=D1=88=D1=8C =D0=B7=D0=B0=D0=
+=BF=D0=B0=D1=81=D1=8B =E2=80=94 =D1=82=D0=B5=D1=80=D1=8F=D0=B5=D1=88=D1=8C =
+=D0=BF=D1=80=D0=BE=D0=B4=D0=B0=D0=B6=D0=B8. =D0=9D=D0=B5=D1=82 =D0=B5=D0=B4=
+=D0=B8=D0=BD=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D0=BE =D0=BF=D1=80=D0=B0=
+=D0=B2=D0=B8=D0=BB=D1=8C=D0=BD=D0=BE=D0=B3=D0=BE =D1=80=D0=B5=D1=88=D0=B5=
+=D0=BD=D0=B8=D1=8F, =D0=B5=D1=81=D1=82=D1=8C =D1=82=D0=BE=D0=BB=D1=8C=D0=BA=
+=D0=BE =D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D1=8F=D0=B5=D0=BC=D1=8B=D0=B9 =
+=D0=B1=D0=B0=D0=BB=D0=B0=D0=BD=D1=81.</p>
+            <p>=D0=9C=D0=B0=D1=82=D1=80=D0=B8=D1=87=D0=BD=D1=8B=D1=85 =D1=
+=81=D1=82=D1=80=D1=83=D0=BA=D1=82=D1=83=D1=80 =D0=B2 =D0=BA=D0=BE=D0=BC=D0=
+=BF=D0=B0=D0=BD=D0=B8=D0=B8 =D0=BD=D0=B5=D1=82 =D0=BF=D1=80=D0=B8=D0=BD=D1=
+=86=D0=B8=D0=BF=D0=B8=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE. =D0=A0=D0=B0=D0=B7=D0=
+=BC=D1=8B=D1=82=D0=BE=D0=B9 =D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=
+=B2=D0=B5=D0=BD=D0=BD=D0=BE=D1=81=D1=82=D0=B8 =D1=82=D0=BE=D0=B6=D0=B5. =D0=
+=9A=D0=B0=D0=B6=D0=B4=D1=8B=D0=B9 =D0=B7=D0=BD=D0=B0=D0=B5=D1=82, =D0=B7=D0=
+=B0 =D1=87=D1=82=D0=BE =D0=BE=D1=82=D0=B2=D0=B5=D1=87=D0=B0=D0=B5=D1=82 =E2=
+=80=94 =D0=B8 =D0=B8=D0=BC=D0=B5=D0=BD=D0=BD=D0=BE =D0=BF=D0=BE=D1=8D=D1=82=
+=D0=BE=D0=BC=D1=83 =D0=BA=D0=B0=D0=B6=D0=B4=D1=8B=D0=B9 =D0=B1=D1=83=D0=B4=
+=D0=B5=D1=82 =D0=B1=D0=B8=D1=82=D1=8C=D1=81=D1=8F =D0=B7=D0=B0 =D1=81=D0=B2=
+=D0=BE=D1=91 =D0=BD=D0=B0 =D1=81=D0=BE=D0=B2=D0=B5=D1=89=D0=B0=D0=BD=D0=B8=
+=D0=B8.</p>
+        </div>
+    </div>
+
+    <!-- Section 4: =D0=9A=D0=BE=D1=80=D0=BF=D0=BE=D1=80=D0=B0=D1=82=D0=B8=
+=D0=B2=D0=BD=D0=B0=D1=8F =D0=BA=D1=83=D0=BB=D1=8C=D1=82=D1=83=D1=80=D0=B0 -=
+->
+    <div id=3D"section-4" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">4</span>
+            =D0=9A=D0=BE=D1=80=D0=BF=D0=BE=D1=80=D0=B0=D1=82=D0=B8=D0=B2=D0=
+=BD=D0=B0=D1=8F =D0=BA=D1=83=D0=BB=D1=8C=D1=82=D1=83=D1=80=D0=B0: =C2=AB=D1=
+=81=D0=BD=D0=B0=D1=87=D0=B0=D0=BB=D0=B0 =D0=B4=D0=BE=D0=BA=D0=B0=D0=B6=D0=
+=B8=C2=BB
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=9A=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D1=8F =D1=81 =D0=
+=BD=D0=B8=D0=B7=D0=BA=D0=BE=D0=B9 =D0=BC=D0=B0=D1=80=D0=B6=D0=BE=D0=B9 =D0=
+=B2 =D0=B2=D1=8B=D1=81=D0=BE=D0=BA=D0=BE=D0=BA=D0=BE=D0=BD=D0=BA=D1=83=D1=
+=80=D0=B5=D0=BD=D1=82=D0=BD=D0=BE=D0=BC =D1=80=D0=B8=D1=82=D0=B5=D0=B9=D0=
+=BB=D0=B5 =D0=BD=D0=B5 =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D0=BF=D0=BE=D0=B7=D0=
+=B2=D0=BE=D0=BB=D0=B8=D1=82=D1=8C =D1=81=D0=B5=D0=B1=D0=B5 =D0=B4=D0=BE=D1=
+=80=D0=BE=D0=B3=D0=B8=D1=85 =D1=8D=D0=BA=D1=81=D0=BF=D0=B5=D1=80=D0=B8=D0=
+=BC=D0=B5=D0=BD=D1=82=D0=BE=D0=B2. =D0=97=D0=B4=D0=B5=D1=81=D1=8C =D0=BD=D0=
+=B5 =D1=81=D1=82=D0=B0=D1=80=D1=82=D0=B0=D0=BF =E2=80=94 =D0=BE=D1=88=D0=B8=
+=D0=B1=D0=BA=D0=B0 =D0=BF=D1=80=D0=B8 =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=
+=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8 =D0=B2=D0=BE=D1=81=
+=D0=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D0=B5=D1=82=D1=81=D1=8F =D0=BD=
+=D0=B5 =D0=BA=D0=B0=D0=BA =C2=AB=D1=86=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=BE=
+=D0=BF=D1=8B=D1=82=C2=BB, =D0=B0 =D0=BA=D0=B0=D0=BA =D1=83=D0=BF=D1=80=D0=
+=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D0=BF=D1=
+=80=D0=BE=D0=B2=D0=B0=D0=BB =D1=81 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D1=
+=81=D1=82=D0=B2=D0=B8=D1=8F=D0=BC=D0=B8.</p>
+            <p class=3D"font-medium text-gray-800">=D0=9A=D1=83=D0=BB=D1=8C=
+=D1=82=D1=83=D1=80=D0=B0 =D0=B2=D1=8B=D1=81=D1=82=D1=80=D0=B0=D0=B8=D0=B2=
+=D0=B0=D0=BB=D0=B0=D1=81=D1=8C =D0=B3=D0=BE=D0=B4=D0=B0=D0=BC=D0=B8 =D0=B2=
+=D0=BE=D0=BA=D1=80=D1=83=D0=B3 =D0=BD=D0=B5=D1=81=D0=BA=D0=BE=D0=BB=D1=8C=
+=D0=BA=D0=B8=D1=85 =D0=BF=D1=80=D0=B8=D0=BD=D1=86=D0=B8=D0=BF=D0=BE=D0=B2:<=
+/p>
+            <ul class=3D"list-disc list-inside space-y-1 ml-2 text-gray-600=
+">
+                <li>=D1=81=D1=82=D0=B0=D0=B1=D0=B8=D0=BB=D1=8C=D0=BD=D0=BE=
+=D1=81=D1=82=D1=8C =D0=B2=D0=B0=D0=B6=D0=BD=D0=B5=D0=B5 =D1=81=D0=BA=D0=BE=
+=D1=80=D0=BE=D1=81=D1=82=D0=B8</li>
+                <li>=D0=BB=D1=8E=D0=B1=D0=B0=D1=8F =D0=B3=D0=B8=D0=BF=D0=BE=
+=D1=82=D0=B5=D0=B7=D0=B0 =D0=BF=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8F=D0=B5=
+=D1=82=D1=81=D1=8F =D1=87=D0=B5=D1=80=D0=B5=D0=B7 =D1=8D=D0=BA=D0=BE=D0=BD=
+=D0=BE=D0=BC=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D1=8D=D1=84=D1=84=
+=D0=B5=D0=BA=D1=82, =D0=B0 =D0=BD=D0=B5 =D1=87=D0=B5=D1=80=D0=B5=D0=B7 =D0=
+=B2=D0=B5=D1=80=D1=83 =D0=B2 =D1=82=D0=B5=D1=85=D0=BD=D0=BE=D0=BB=D0=BE=D0=
+=B3=D0=B8=D1=8E</li>
+                <li>CAPEX =D1=82=D1=80=D0=B5=D0=B1=D1=83=D0=B5=D1=82 =D0=BF=
+=D1=80=D0=BE=D0=B7=D1=80=D0=B0=D1=87=D0=BD=D0=BE=D0=B9 =D1=84=D0=B8=D0=BD=
+=D0=B0=D0=BD=D1=81=D0=BE=D0=B2=D0=BE=D0=B9 =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=
+=D0=B8 =D1=81 =D0=BF=D0=BE=D0=BD=D1=8F=D1=82=D0=BD=D1=8B=D0=BC =D1=81=D1=80=
+=D0=BE=D0=BA=D0=BE=D0=BC =D0=BE=D0=BA=D1=83=D0=BF=D0=B0=D0=B5=D0=BC=D0=BE=
+=D1=81=D1=82=D0=B8</li>
+                <li>=D0=BE=D0=BF=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=BE=D0=BD=
+=D0=BD=D1=8B=D0=B5 =D1=80=D0=B8=D1=81=D0=BA=D0=B8 =E2=80=94 =D0=BD=D0=B5 =
+=D0=BC=D0=B5=D0=BB=D0=BE=D1=87=D1=8C, =D0=B0 =D1=81=D0=B8=D1=81=D1=82=D0=B5=
+=D0=BC=D0=BD=D0=B0=D1=8F =D1=83=D0=B3=D1=80=D0=BE=D0=B7=D0=B0</li>
+            </ul>
+            <p>=D0=98=D0=BC=D0=B5=D0=BD=D0=BD=D0=BE =D0=BF=D0=BE=D1=8D=D1=
+=82=D0=BE=D0=BC=D1=83 =D0=B7=D0=B4=D0=B5=D1=81=D1=8C =D0=BD=D0=B5=D1=82 =D0=
+=BF=D1=80=D0=B0=D0=BA=D1=82=D0=B8=D0=BA=D0=B8 =C2=AB=D0=B7=D0=B0=D0=BF=D1=
+=83=D1=81=D1=82=D0=B8=D0=BC =D0=B2 =D0=BF=D1=80=D0=BE=D0=B4 =D0=B8 =D0=BE=
+=D0=BF=D1=82=D0=B8=D0=BC=D0=B8=D0=B7=D0=B8=D1=80=D1=83=D0=B5=D0=BC =D0=BF=
+=D0=BE =D1=85=D0=BE=D0=B4=D1=83=C2=BB. =D0=A1=D1=85=D0=B5=D0=BC=D0=B0 =D0=
+=B2=D1=81=D0=B5=D0=B3=D0=B4=D0=B0 =D0=BE=D0=B4=D0=BD=D0=B0: =D0=BF=D0=B8=D0=
+=BB=D0=BE=D1=82 =E2=86=92 =D0=BE=D1=86=D0=B5=D0=BD=D0=BA=D0=B0 =D1=8D=D1=84=
+=D1=84=D0=B5=D0=BA=D1=82=D0=B0 =E2=86=92 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=
+=B8=D0=B5 =D0=BE =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=
+=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8. =D0=A1=D0=B5=D0=B9=D1=87=D0=B0=D1=81 =D0=
+=BF=D0=B8=D0=BB=D0=BE=D1=82 =D0=BE=D1=82=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=
+=B0=D0=BD =D0=B4=D0=B2=D0=B0 =D0=B3=D0=BE=D0=B4=D0=B0, =D1=8D=D1=84=D1=84=
+=D0=B5=D0=BA=D1=82 =D0=B5=D1=81=D1=82=D1=8C =E2=80=94 =D0=BD=D0=BE =D0=BC=
+=D0=BE=D0=B4=D0=B5=D0=BB=D1=8C =D0=B4=D0=B5=D0=B3=D1=80=D0=B0=D0=B4=D0=B8=
+=D1=80=D1=83=D0=B5=D1=82. =D0=98 =D1=8D=D1=82=D0=BE =D1=81=D0=BE=D0=B7=D0=
+=B4=D0=B0=D1=91=D1=82 =D0=BD=D0=B0=D1=81=D1=82=D0=BE=D1=8F=D1=89=D1=83=D1=
+=8E =D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=87=D0=B5=D1=81=D0=
+=BA=D1=83=D1=8E =D0=B4=D0=B8=D0=BB=D0=B5=D0=BC=D0=BC=D1=83, =D0=B0 =D0=BD=
+=D0=B5 =D0=BF=D1=80=D0=BE=D1=81=D1=82=D0=BE =D1=82=D0=B5=D1=85=D0=BD=D0=B8=
+=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81.<=
+/p>
+        </div>
+    </div>
+
+    <!-- Section 5: =D0=A0=D0=BE=D0=BB=D0=B8 =D0=B8 =D0=B8=D0=BD=D1=82=D0=
+=B5=D1=80=D0=B5=D1=81=D1=8B -->
+    <div id=3D"section-5" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">5</span>
+            =D0=A0=D0=BE=D0=BB=D0=B8 =D0=B8 =D0=B8=D0=BD=D1=82=D0=B5=D1=80=
+=D0=B5=D1=81=D1=8B
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=A3 =D0=BA=D0=B0=D0=B6=D0=B4=D0=BE=D0=B3=D0=BE =D1=83=D1=
+=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=B0 =D0=BE=D0=B1=D1=81=D1=83=D0=
+=B6=D0=B4=D0=B5=D0=BD=D0=B8=D1=8F =D1=81=D0=B2=D0=BE=D1=8F =D0=BE=D0=BF=D1=
+=82=D0=B8=D0=BA=D0=B0, =D1=81=D0=B2=D0=BE=D0=B8 =D0=BC=D0=B5=D1=82=D1=80=D0=
+=B8=D0=BA=D0=B8 =D0=B8 =D1=81=D0=B2=D0=BE=D1=8F =D0=BC=D0=BE=D1=82=D0=B8=D0=
+=B2=D0=B0=D1=86=D0=B8=D1=8F. =D0=A2=D0=BE, =D1=87=D1=82=D0=BE =D0=B4=D0=BB=
+=D1=8F =D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D1=80=D0=BE=D0=BB=D0=B8 =D0=B2=D1=8B=
+=D0=B3=D0=BB=D1=8F=D0=B4=D0=B8=D1=82 =D0=BA=D0=B0=D0=BA =D0=BE=D1=87=D0=B5=
+=D0=B2=D0=B8=D0=B4=D0=BD=D1=8B=D0=B9 =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=8E=
+=D1=89=D0=B8=D0=B9 =D1=88=D0=B0=D0=B3, =D0=B4=D0=BB=D1=8F =D0=B4=D1=80=D1=
+=83=D0=B3=D0=BE=D0=B9 =E2=80=94 =D0=BF=D1=80=D1=8F=D0=BC=D0=B0=D1=8F =D1=83=
+=D0=B3=D1=80=D0=BE=D0=B7=D0=B0 =D0=BF=D0=BE=D0=BA=D0=B0=D0=B7=D0=B0=D1=82=
+=D0=B5=D0=BB=D1=8F=D0=BC. =D0=90=D1=81=D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BD=
+=D1=82 =D0=B4=D0=BE=D0=BB=D0=B6=D0=B5=D0=BD =D0=B4=D0=B5=D1=80=D0=B6=D0=B0=
+=D1=82=D1=8C =D0=B2 =D0=B3=D0=BE=D0=BB=D0=BE=D0=B2=D0=B5 =D0=B2=D1=81=D0=B5=
+=D1=85 =D0=BE=D0=B4=D0=BD=D0=BE=D0=B2=D1=80=D0=B5=D0=BC=D0=B5=D0=BD=D0=BD=
+=D0=BE.</p>
+
+            <!-- CAITO -->
+            <div class=3D"bg-indigo-50 border border-indigo-200 rounded-lg =
+p-4">
+                <h3 class=3D"font-bold text-indigo-800 text-sm mb-1">Chief =
+AI &amp; Technology Officer =E2=80=94 =D0=B2=D0=B0=D1=88=D0=B0 =D1=80=D0=BE=
+=D0=BB=D1=8C</h3>
+                <p class=3D"text-gray-700">=D0=9E=D1=82=D0=B2=D0=B5=D1=87=
+=D0=B0=D0=B5=D1=82 =D0=B7=D0=B0 =D1=82=D0=B5=D1=85=D0=BD=D0=BE=D0=BB=D0=BE=
+=D0=B3=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D1=83=D1=8E =D1=81=D1=82=D1=80=D0=B0=
+=D1=82=D0=B5=D0=B3=D0=B8=D1=8E =D0=B8 =D1=80=D0=B0=D0=B7=D0=B2=D0=B8=D1=82=
+=D0=B8=D0=B5 AI-=D0=BF=D0=BB=D0=B0=D1=82=D1=84=D0=BE=D1=80=D0=BC=D1=8B. =D0=
+=92 =D0=BF=D0=BE=D0=B4=D1=87=D0=B8=D0=BD=D0=B5=D0=BD=D0=B8=D0=B8 =E2=80=94 =
+ML-=D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 =D0=B8 =D0=B8=D0=BD=D0=B6=D0=
+=B5=D0=BD=D0=B5=D1=80=D1=8B =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85. =D0=97=D0=
+=BD=D0=B0=D0=B5=D1=82 =D0=BF=D1=80=D0=BE =D0=B4=D0=B5=D0=B3=D1=80=D0=B0=D0=
+=B4=D0=B0=D1=86=D0=B8=D1=8E =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8 =D0=B8=D0=
+=B7=D0=BD=D1=83=D1=82=D1=80=D0=B8, =D0=BF=D0=BE=D0=BD=D0=B8=D0=BC=D0=B0=D0=
+=B5=D1=82 =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=B8=D1=87=D0=B5=D0=BD=D0=B8=D1=
+=8F =D0=B8=D0=BD=D1=84=D1=80=D0=B0=D1=81=D1=82=D1=80=D1=83=D0=BA=D1=82=D1=
+=83=D1=80=D1=8B, =D0=B2=D0=B8=D0=B4=D0=B8=D1=82 =D1=84=D0=B8=D0=BD=D0=B0=D0=
+=BD=D1=81=D0=BE=D0=B2=D1=83=D1=8E =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D1=8C =E2=
+=80=94 =D0=B8 =D0=BF=D1=80=D0=B8 =D1=8D=D1=82=D0=BE=D0=BC =D0=B4=D0=BE=D0=
+=BB=D0=B6=D0=B5=D0=BD =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D1=8C =D1=80=D0=
+=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D0=BE=D0=
+=B5 =D1=83=D1=81=D1=82=D1=80=D0=BE=D0=B8=D1=82 =D1=81=D0=BE=D0=B2=D0=B5=D1=
+=82 =D0=B4=D0=B8=D1=80=D0=B5=D0=BA=D1=82=D0=BE=D1=80=D0=BE=D0=B2.</p>
+                <p class=3D"text-xs text-indigo-600 mt-2 font-medium">KPI: =
+incremental revenue from personalization, uplift =D1=80=D0=B5=D0=BA=D0=BE=
+=D0=BC=D0=B5=D0=BD=D0=B4=D0=B0=D1=86=D0=B8=D0=B9 =D0=BF=D0=BE A/B-=D1=82=D0=
+=B5=D1=81=D1=82=D0=B0=D0=BC, =D1=81=D1=82=D0=B0=D0=B1=D0=B8=D0=BB=D1=8C=D0=
+=BD=D0=BE=D1=81=D1=82=D1=8C =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D1=8B (SLA=
+, latency), =D1=81=D1=82=D0=BE=D0=B8=D0=BC=D0=BE=D1=81=D1=82=D1=8C =D0=B8=
+=D0=BD=D1=84=D1=80=D0=B0=D1=81=D1=82=D1=80=D1=83=D0=BA=D1=82=D1=83=D1=80=D1=
+=8B =D0=BD=D0=B0 =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=
+=B5=D0=BB=D1=8F.</p>
+                <p class=3D"text-gray-600 mt-2 text-xs">=D0=93=D0=BB=D0=B0=
+=D0=B2=D0=BD=D0=B0=D1=8F =D1=81=D0=BB=D0=BE=D0=B6=D0=BD=D0=BE=D1=81=D1=82=
+=D1=8C =D1=80=D0=BE=D0=BB=D0=B8: =D0=BD=D0=B5=D0=BB=D1=8C=D0=B7=D1=8F =D1=
+=81=D0=BF=D1=80=D1=8F=D1=82=D0=B0=D1=82=D1=8C=D1=81=D1=8F =D0=BD=D0=B8 =D0=
+=B7=D0=B0 =C2=AB=D1=82=D0=B5=D1=85=D0=BD=D0=B0=D1=80=D0=B8 =D0=B3=D0=BE=D0=
+=B2=D0=BE=D1=80=D1=8F=D1=82 =D0=BD=D0=B5=D0=BB=D1=8C=D0=B7=D1=8F=C2=BB, =D0=
+=BD=D0=B8 =D0=B7=D0=B0 =C2=AB=D0=B1=D0=B8=D0=B7=D0=BD=D0=B5=D1=81 =D1=82=D1=
+=80=D0=B5=D0=B1=D1=83=D0=B5=D1=82 =D0=B7=D0=B0=D0=BF=D1=83=D1=81=D0=BA=D0=
+=B0=D1=82=D1=8C=C2=BB. =D0=9D=D1=83=D0=B6=D0=BD=D0=BE =D0=BF=D1=80=D0=B8=D0=
+=BD=D1=8F=D1=82=D1=8C =D1=81=D0=BE=D0=B1=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=
+=BD=D0=BE=D0=B5 =D0=BE=D0=B1=D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=BD=D0=BE=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =E2=80=94 =D0=B8=
+ =D1=83=D0=BC=D0=B5=D1=82=D1=8C =D0=B5=D0=B3=D0=BE =D0=B7=D0=B0=D1=89=D0=B8=
+=D1=82=D0=B8=D1=82=D1=8C =D0=BF=D0=B5=D1=80=D0=B5=D0=B4 =D0=BA=D0=B0=D0=B6=
+=D0=B4=D1=8B=D0=BC =D0=B8=D0=B7 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=
+=D0=BA=D0=BE=D0=B2.</p>
+            </div>
+
+            <!-- CEO -->
+            <div class=3D"bg-gray-50 border border-gray-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-gray-800 text-sm mb-1">CEO</h3>
+                <p class=3D"text-gray-700">=D0=A1=D0=BC=D0=BE=D1=82=D1=80=
+=D0=B8=D1=82 =D0=BD=D0=B0 =D0=B3=D0=BE=D1=80=D0=B8=D0=B7=D0=BE=D0=BD=D1=82 =
+2=E2=80=933 =D0=B3=D0=BE=D0=B4=D0=B0. =D0=95=D0=BC=D1=83 =D0=BD=D1=83=D0=B6=
+=D0=B5=D0=BD =D1=80=D0=BE=D1=81=D1=82 =D0=B4=D0=BE=D0=BB=D0=B8 =D1=80=D1=8B=
+=D0=BD=D0=BA=D0=B0 =D0=B8 =D1=83=D1=81=D0=BA=D0=BE=D1=80=D0=B5=D0=BD=D0=B8=
+=D0=B5 =D1=86=D0=B8=D1=84=D1=80=D0=BE=D0=B2=D0=BE=D0=B9 =D0=B2=D1=8B=D1=80=
+=D1=83=D1=87=D0=BA=D0=B8. =D0=93=D0=BE=D1=82=D0=BE=D0=B2 =D0=BF=D0=BE=D0=B4=
+=D0=B4=D0=B5=D1=80=D0=B6=D0=B0=D1=82=D1=8C =D0=BA=D0=BE=D0=BD=D1=82=D1=80=
+=D0=BE=D0=BB=D0=B8=D1=80=D1=83=D0=B5=D0=BC=D1=8B=D0=B9 =D1=80=D0=B8=D1=81=
+=D0=BA, =D0=B5=D1=81=D0=BB=D0=B8 =D0=B2=D0=B8=D0=B4=D0=B8=D1=82 =D1=81=D1=
+=82=D1=80=D0=B0=D1=82=D0=B5=D0=B3=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B5=
+ =D0=BE=D0=BA=D0=BD=D0=BE. =D0=9A=D0=BE=D0=BD=D0=BA=D1=83=D1=80=D0=B5=D0=BD=
+=D1=82=D1=8B =D0=BE=D0=B1=D1=8A=D1=8F=D0=B2=D0=B8=D0=BB=D0=B8 =D0=BE =D0=BC=
+=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=B8=D0=B8 =E2=80=94 =D0=B4=D0=BB=D1=8F CEO =D1=8D=D1=82=D0=BE =D1=83=D0=B6=
+=D0=B5 =D0=B0=D1=80=D0=B3=D1=83=D0=BC=D0=B5=D0=BD=D1=82.</p>
+                <p class=3D"text-gray-600 mt-2 text-xs">=D0=92=D0=B0=D0=B6=
+=D0=BD=D0=BE: CEO =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D0=B4=D0=B0=D0=B2=D0=B8=
+=D1=82=D1=8C =D1=8D=D0=BC=D0=BE=D1=86=D0=B8=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=
+=D0=BD=D0=BE =D0=B8 =D0=B0=D0=BF=D0=B5=D0=BB=D0=BB=D0=B8=D1=80=D0=BE=D0=B2=
+=D0=B0=D1=82=D1=8C =D0=BA =D1=81=D1=80=D0=BE=D1=87=D0=BD=D0=BE=D1=81=D1=82=
+=D0=B8. =D0=9D=D0=BE =D0=B5=D1=81=D0=BB=D0=B8 =D0=B5=D0=B3=D0=BE =D0=BF=D0=
+=BE=D0=BF=D1=80=D0=BE=D1=81=D0=B8=D1=82=D1=8C =D0=B2=D0=B7=D1=8F=D1=82=D1=
+=8C =D0=BD=D0=B0 =D1=81=D0=B5=D0=B1=D1=8F =D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=
+=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D0=BE=D1=81=D1=82=D1=8C =D0=B7=D0=B0 =D0=
+=BF=D0=B5=D1=80=D0=B5=D1=81=D0=BC=D0=BE=D1=82=D1=80 =D1=86=D0=B5=D0=BB=D0=
+=B5=D0=B2=D1=8B=D1=85 =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA =D0=BF=D1=80=D0=
+=B8 =D1=83=D1=80=D0=B5=D0=B7=D0=B0=D0=BD=D0=BD=D0=BE=D0=BC =D0=B1=D1=8E=D0=
+=B4=D0=B6=D0=B5=D1=82=D0=B5 =E2=80=94 =D1=80=D0=B0=D0=B7=D0=B3=D0=BE=D0=B2=
+=D0=BE=D1=80 =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D1=81=D1=82=D0=B0=D1=82=D1=8C =
+=D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=B5=D1=81=D0=BD=D0=B5=D0=B5.</p>
+            </div>
+
+            <!-- CFO -->
+            <div class=3D"bg-gray-50 border border-gray-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-gray-800 text-sm mb-1">CFO</h3>
+                <p class=3D"text-gray-700">=D0=96=D0=B8=D0=B2=D1=91=D1=82 =
+=D0=B2 =D0=BC=D0=B8=D1=80=D0=B5 =D0=BC=D0=B0=D1=80=D0=B6=D0=B8=D0=BD=D0=B0=
+=D0=BB=D1=8C=D0=BD=D0=BE=D1=81=D1=82=D0=B8, CAPEX =D0=B8 =D0=BF=D1=80=D0=B5=
+=D0=B4=D1=81=D0=BA=D0=B0=D0=B7=D1=83=D0=B5=D0=BC=D0=BE=D0=B9 =D1=8D=D0=BA=
+=D0=BE=D0=BD=D0=BE=D0=BC=D0=B8=D0=BA=D0=B8. =D0=9C=D0=B0=D1=81=D1=88=D1=82=
+=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B1=D0=B5=
+=D0=B7 =D0=BF=D1=80=D0=BE=D0=B7=D1=80=D0=B0=D1=87=D0=BD=D0=BE=D0=B9 =D1=84=
+=D0=B8=D0=BD=D0=B0=D0=BD=D1=81=D0=BE=D0=B2=D0=BE=D0=B9 =D0=BC=D0=BE=D0=B4=
+=D0=B5=D0=BB=D0=B8 =D0=B4=D0=BB=D1=8F =D0=BD=D0=B5=D0=B3=D0=BE =E2=80=94 =
+=D0=BD=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5, =D0=B0 =D1=80=D0=
+=B8=D1=81=D0=BA. =D0=9E=D1=81=D0=BE=D0=B1=D0=B5=D0=BD=D0=BD=D0=BE =D0=BA=D1=
+=80=D0=B8=D1=82=D0=B8=D1=87=D0=B5=D0=BD =D1=82=D0=B0=D0=BC, =D0=B3=D0=B4=D0=
+=B5 =D1=8D=D1=84=D1=84=D0=B5=D0=BA=D1=82 =D0=BF=D0=BE=D1=81=D1=82=D1=80=D0=
+=BE=D0=B5=D0=BD =D0=BD=D0=B0 =D0=B4=D0=BE=D0=BF=D1=83=D1=89=D0=B5=D0=BD=D0=
+=B8=D1=8F=D1=85.</p>
+                <p class=3D"text-gray-600 mt-2 text-xs">=D0=92=D0=B0=D0=B6=
+=D0=BD=D0=BE: CFO =D0=BD=D0=B5 =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D0=B2 =D0=BE=
+=D0=B4=D0=BD=D0=BE=D1=81=D1=82=D0=BE=D1=80=D0=BE=D0=BD=D0=BD=D0=B5=D0=BC =
+=D0=BF=D0=BE=D1=80=D1=8F=D0=B4=D0=BA=D0=B5 =D1=83=D1=80=D0=B5=D0=B7=D0=B0=
+=D1=82=D1=8C CAPEX =D0=BD=D0=B0 =D0=BA=D0=BE=D0=BD=D0=BA=D1=80=D0=B5=D1=82=
+=D0=BD=D0=BE=D0=B5 =D0=BD=D0=B0=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=B1=D0=B5=D0=B7 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F =D1=81 CEO =D0=B8 =D1=81=D0=BE=D0=B2=D0=B5=
+=D1=82=D0=BE=D0=BC. =D0=95=D1=81=D0=BB=D0=B8 =D0=BE=D0=BD =D0=B7=D0=B0=D1=
+=8F=D0=B2=D0=BB=D1=8F=D0=B5=D1=82 =D0=BE =D1=81=D0=BE=D0=BA=D1=80=D0=B0=D1=
+=89=D0=B5=D0=BD=D0=B8=D0=B8 =D0=BD=D0=B0 30% =E2=80=94 =D1=8D=D1=82=D0=BE =
+=D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D1=82=D1=80=D0=B5=D0=B1=D1=83=
+=D0=B5=D1=82 =D0=BE=D0=B1=D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=
+=D1=8F.</p>
+            </div>
+
+            <!-- COO -->
+            <div class=3D"bg-gray-50 border border-gray-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-gray-800 text-sm mb-1">COO</h3>
+                <p class=3D"text-gray-700">=D0=9E=D1=82=D0=B2=D0=B5=D1=87=
+=D0=B0=D0=B5=D1=82 =D0=B7=D0=B0 =D1=82=D0=BE, =D1=87=D1=82=D0=BE=D0=B1=D1=
+=8B =D1=82=D0=BE=D0=B2=D0=B0=D1=80 =D0=B1=D1=8B=D0=BB =D0=BD=D0=B0 =D0=BF=
+=D0=BE=D0=BB=D0=BA=D0=B5 =D0=B8 =D0=B7=D0=B0=D0=BA=D0=B0=D0=B7 =D0=B4=D0=BE=
+=D0=B5=D1=85=D0=B0=D0=BB =D0=B2=D0=BE=D0=B2=D1=80=D0=B5=D0=BC=D1=8F. =D0=9B=
+=D1=8E=D0=B1=D0=BE=D0=B5 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=
+=D0=B5, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D0=BE=D0=B5 =D1=81=D0=BE=D0=B7=D0=B4=
+=D0=B0=D1=91=D1=82 =D0=BD=D0=B0=D0=B3=D1=80=D1=83=D0=B7=D0=BA=D1=83 =D0=BD=
+=D0=B0 =D0=BB=D0=BE=D0=B3=D0=B8=D1=81=D1=82=D0=B8=D0=BA=D1=83 =D0=B8=D0=BB=
+=D0=B8 =D1=81=D0=BA=D0=BB=D0=B0=D0=B4=D1=8B, =E2=80=94 =D1=83=D0=B3=D1=80=
+=D0=BE=D0=B7=D0=B0 =D0=B5=D0=B3=D0=BE =D0=BF=D0=BE=D0=BA=D0=B0=D0=B7=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8F=D0=BC. =D0=9C=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=
+=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BE=D0=BD=D0=BB=D0=B0=
+=D0=B9=D0=BD=D0=B0 =D0=B1=D0=B5=D0=B7 =D1=80=D0=B0=D1=81=D1=88=D0=B8=D1=80=
+=D0=B5=D0=BD=D0=B8=D1=8F =D0=BE=D0=BF=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=BE=
+=D0=BD=D0=BD=D1=8B=D1=85 =D0=BC=D0=BE=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B5=
+=D0=B9 =E2=80=94 =D1=8D=D1=82=D0=BE =D0=BF=D1=80=D1=8F=D0=BC=D0=BE=D0=B9 =
+=D0=BF=D1=83=D1=82=D1=8C =D0=BA out-of-stock =D0=B8 =D1=80=D0=BE=D1=81=D1=
+=82=D1=83 =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=D0=B0=D1=82=D0=BE=D0=B2.</p>
+            </div>
+
+            <!-- CDTO -->
+            <div class=3D"bg-gray-50 border border-gray-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-gray-800 text-sm mb-1">Chief Di=
+gital Transformation Officer (CDTO)</h3>
+                <p class=3D"text-gray-700">=D0=93=D0=BB=D0=B0=D0=B2=D0=BD=
+=D1=8B=D0=B9 =D1=81=D0=BE=D1=8E=D0=B7=D0=BD=D0=B8=D0=BA =D0=B8=D0=B4=D0=B5=
+=D0=B8 =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=
+=D0=B0=D0=BD=D0=B8=D1=8F. =D0=94=D0=BB=D1=8F =D0=BD=D0=B5=D0=B3=D0=BE AI-=
+=D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B0=D1=86=D0=
+=B8=D1=8F =E2=80=94 =D1=8D=D1=82=D0=BE =D0=B2=D1=8B=D1=80=D1=83=D1=87=D0=BA=
+=D0=B0, =D1=87=D0=B0=D1=81=D1=82=D0=BE=D1=82=D0=B0 =D0=BF=D0=BE=D0=BA=D1=83=
+=D0=BF=D0=BE=D0=BA, =D1=83=D0=B4=D0=B5=D1=80=D0=B6=D0=B0=D0=BD=D0=B8=D0=B5 =
+=D0=BA=D0=BB=D0=B8=D0=B5=D0=BD=D1=82=D0=BE=D0=B2. =D0=93=D0=BE=D1=82=D0=BE=
+=D0=B2 =D0=BC=D0=B8=D1=80=D0=B8=D1=82=D1=8C=D1=81=D1=8F =D1=81 =D0=BD=D0=B5=
+=D0=B8=D0=B4=D0=B5=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=B9 =D1=82=D0=B5=D1=85=
+=D0=BD=D0=BE=D0=BB=D0=BE=D0=B3=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B9 =
+=D0=B7=D1=80=D0=B5=D0=BB=D0=BE=D1=81=D1=82=D1=8C=D1=8E =D1=80=D0=B0=D0=B4=
+=D0=B8 =D1=81=D0=BA=D0=BE=D1=80=D0=BE=D1=81=D1=82=D0=B8 =D0=B7=D0=B0=D0=BF=
+=D1=83=D1=81=D0=BA=D0=B0. =D0=95=D0=B3=D0=BE =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=
+=D0=B8=D1=8F =D1=87=D0=B0=D1=81=D1=82=D0=BE =D0=B0=D0=B3=D1=80=D0=B5=D1=81=
+=D1=81=D0=B8=D0=B2=D0=BD=D0=B5=D0=B5, =D1=87=D0=B5=D0=BC =D1=83 =D1=82=D0=
+=B5=D1=85=D0=BD=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D1=85 =D0=BA=D0=BE=D0=
+=BC=D0=B0=D0=BD=D0=B4 =E2=80=94 =D0=BE=D0=BD =D0=B2=D0=B8=D0=B4=D0=B8=D1=82=
+ =D0=BF=D0=BE=D1=82=D0=B5=D0=BD=D1=86=D0=B8=D0=B0=D0=BB, =D0=B0 =D0=BD=D0=
+=B5 =D1=82=D0=B5=D1=85=D0=BD=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D0=
+=B4=D0=BE=D0=BB=D0=B3.</p>
+            </div>
+
+            <!-- Investors -->
+            <div class=3D"bg-gray-50 border border-gray-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-gray-800 text-sm mb-1">=D0=98=
+=D0=BD=D0=B2=D0=B5=D1=81=D1=82=D0=BE=D1=80=D1=8B =D0=B8 =D1=81=D0=BE=D0=B2=
+=D0=B5=D1=82 =D0=B4=D0=B8=D1=80=D0=B5=D0=BA=D1=82=D0=BE=D1=80=D0=BE=D0=B2</=
+h3>
+                <p class=3D"text-gray-700">=D0=A1=D0=BC=D0=BE=D1=82=D1=80=
+=D1=8F=D1=82 =D0=BD=D0=B0 =D0=BA=D0=B0=D0=BF=D0=B8=D1=82=D0=B0=D0=BB=D0=B8=
+=D0=B7=D0=B0=D1=86=D0=B8=D1=8E =D0=B8 =D0=B4=D0=BE=D0=BB=D0=B3=D0=BE=D1=81=
+=D1=80=D0=BE=D1=87=D0=BD=D1=8B=D0=B9 =D1=80=D0=BE=D1=81=D1=82. =D0=A5=D0=BE=
+=D1=82=D1=8F=D1=82, =D1=87=D1=82=D0=BE=D0=B1=D1=8B AI =D0=B1=D1=8B=D0=BB =
+=D0=BD=D0=B5 =D0=BF=D0=B8=D0=BB=D0=BE=D1=82=D0=BE=D0=BC =D0=BD=D0=B0=D0=B2=
+=D1=81=D0=B5=D0=B3=D0=B4=D0=B0, =D0=B0 =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=
+=D0=B1=D0=B8=D1=80=D1=83=D0=B5=D0=BC=D1=8B=D0=BC =D0=B4=D1=80=D0=B0=D0=B9=
+=D0=B2=D0=B5=D1=80=D0=BE=D0=BC. =D0=9F=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=
+=D0=B8=D0=B2=D0=B0=D1=8E=D1=82 =D1=82=D0=B5=D1=85=D0=BD=D0=BE=D0=BB=D0=BE=
+=D0=B3=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B5 =D0=B0=D0=BC=D0=B1=D0=B8=
+=D1=86=D0=B8=D0=B8 =E2=80=94 =D0=BD=D0=BE =D0=BE=D0=B6=D0=B8=D0=B4=D0=B0=D1=
+=8E=D1=82 =D0=BF=D0=BE=D0=BD=D1=8F=D1=82=D0=BD=D0=BE=D0=B9 =D1=81=D0=B2=D1=
+=8F=D0=B7=D0=B8 =D0=BC=D0=B5=D0=B6=D0=B4=D1=83 =D0=B8=D0=BD=D0=B2=D0=B5=D1=
+=81=D1=82=D0=B8=D1=86=D0=B8=D1=8F=D0=BC=D0=B8 =D0=B2 =D1=82=D0=B5=D1=85=D0=
+=BD=D0=BE=D0=BB=D0=BE=D0=B3=D0=B8=D0=B8 =D0=B8 =D1=81=D1=82=D0=BE=D0=B8=D0=
+=BC=D0=BE=D1=81=D1=82=D1=8C=D1=8E =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=
+=B8=D0=B8. =D0=A2=D0=B5=D1=80=D0=BF=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BD=D0=B5 =
+=D0=B1=D0=B5=D1=81=D0=BA=D0=BE=D0=BD=D0=B5=D1=87=D0=BD=D0=BE.</p>
+            </div>
+
+            <!-- ML team -->
+            <div class=3D"bg-gray-50 border border-gray-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-gray-800 text-sm mb-1">ML-=D0=
+=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0</h3>
+                <p class=3D"text-gray-700">=D0=9F=D0=BE=D0=B4=D1=87=D0=B8=
+=D0=BD=D1=8F=D0=B5=D1=82=D1=81=D1=8F Chief AI &amp; Technology Officer. =D0=
+=97=D0=BD=D0=B0=D0=B5=D1=82 =D0=BF=D1=80=D0=BE =D0=B4=D0=B5=D0=B3=D1=80=D0=
+=B0=D0=B4=D0=B0=D1=86=D0=B8=D1=8E =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8 =D0=
+=BB=D1=83=D1=87=D1=88=D0=B5 =D0=B2=D1=81=D0=B5=D1=85 =E2=80=94 =D0=B2=D0=B8=
+=D0=B4=D0=B8=D1=82 =D1=86=D0=B8=D1=84=D1=80=D1=8B, =D0=BF=D0=BE=D0=BD=D0=B8=
+=D0=BC=D0=B0=D0=B5=D1=82 =D0=BF=D1=80=D0=B8=D1=87=D0=B8=D0=BD=D1=8B. =D0=A1=
+=D0=B4=D0=B5=D1=80=D0=B6=D0=B0=D0=BD=D0=BD=D0=BE =D0=BE=D1=82=D0=BD=D0=BE=
+=D1=81=D0=B8=D1=82=D1=81=D1=8F =D0=BA =D1=83=D1=81=D0=BA=D0=BE=D1=80=D0=B5=
+=D0=BD=D0=BD=D0=BE=D0=BC=D1=83 =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=
+=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8E: =D0=BD=D0=B5 =D0=B8=D0=B7=
+ =D1=81=D1=82=D1=80=D0=B0=D1=85=D0=B0, =D0=B0 =D0=BF=D0=BE=D1=82=D0=BE=D0=
+=BC=D1=83 =D1=87=D1=82=D0=BE =D0=B2=D0=B8=D0=B4=D0=B8=D1=82, =D1=87=D1=82=
+=D0=BE =D0=B1=D1=83=D0=B4=D0=B5=D1=82 =D1=81 =D0=BA=D0=B0=D1=87=D0=B5=D1=81=
+=D1=82=D0=B2=D0=BE=D0=BC =D1=80=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=D0=B4=
+=D0=B0=D1=86=D0=B8=D0=B9 =D0=BF=D1=80=D0=B8 =D1=80=D0=BE=D1=81=D1=82=D0=B5 =
+=D0=BD=D0=B0=D0=B3=D1=80=D1=83=D0=B7=D0=BA=D0=B8 =D0=B1=D0=B5=D0=B7 =D0=BF=
+=D0=B5=D1=80=D0=B5=D0=BE=D0=B1=D1=83=D1=87=D0=B5=D0=BD=D0=B8=D1=8F.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 6: AI-=D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D0=
+=B8=D0=B7=D0=B0=D1=86=D0=B8=D1=8F -->
+    <div id=3D"section-6" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">6</span>
+            AI-=D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=
+=D0=B0=D1=86=D0=B8=D1=8F: =D1=87=D1=82=D0=BE =D1=83=D0=B6=D0=B5 =D0=B5=D1=
+=81=D1=82=D1=8C
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =D1=80=D0=B0=D0=
+=B1=D0=BE=D1=82=D0=B0=D0=B5=D1=82 =D0=B4=D0=B2=D0=B0 =D0=B3=D0=BE=D0=B4=D0=
+=B0. =D0=97=D0=B0 =D1=8D=D1=82=D0=BE =D0=B2=D1=80=D0=B5=D0=BC=D1=8F =D0=BD=
+=D0=B0=D0=BA=D0=BE=D0=BF=D0=BB=D0=B5=D0=BD=D0=BE =D0=B4=D0=BE=D1=81=D1=82=
+=D0=B0=D1=82=D0=BE=D1=87=D0=BD=D0=BE =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85, =
+=D1=87=D1=82=D0=BE=D0=B1=D1=8B =D0=BF=D0=BE=D0=BD=D0=B8=D0=BC=D0=B0=D1=82=
+=D1=8C, =D1=87=D1=82=D0=BE =D0=BE=D0=BD=D0=B0 =D1=83=D0=BC=D0=B5=D0=B5=D1=
+=82 =E2=80=94 =D0=B8 =D0=B3=D0=B4=D0=B5 =D0=BD=D0=B0=D1=87=D0=B8=D0=BD=D0=
+=B0=D0=B5=D1=82 =D1=81=D1=8B=D0=BF=D0=B0=D1=82=D1=8C=D1=81=D1=8F.</p>
+            <p><span class=3D"font-medium text-gray-800">=D0=A2=D0=BE=D1=87=
+=D0=BA=D0=B8 =D0=BA=D0=BE=D0=BD=D1=82=D0=B0=D0=BA=D1=82=D0=B0 =D1=81 =D0=BA=
+=D0=BB=D0=B8=D0=B5=D0=BD=D1=82=D0=BE=D0=BC:</span> =D1=80=D0=B5=D0=BA=D0=BE=
+=D0=BC=D0=B5=D0=BD=D0=B4=D0=B0=D1=86=D0=B8=D0=B8 =D1=82=D0=BE=D0=B2=D0=B0=
+=D1=80=D0=BE=D0=B2 =D0=B2 =D0=BF=D1=80=D0=B8=D0=BB=D0=BE=D0=B6=D0=B5=D0=BD=
+=D0=B8=D0=B8 =D0=B8 =D0=BD=D0=B0 =D1=81=D0=B0=D0=B9=D1=82=D0=B5, =D0=BF=D0=
+=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 push-=D1=83=
+=D0=B2=D0=B5=D0=B4=D0=BE=D0=BC=D0=BB=D0=B5=D0=BD=D0=B8=D1=8F =D0=B8 email-=
+=D1=80=D0=B0=D1=81=D1=81=D1=8B=D0=BB=D0=BA=D0=B8, =D0=BC=D0=B5=D1=85=D0=B0=
+=D0=BD=D0=B8=D0=BA=D0=B8 =D0=B1=D0=BE=D0=BD=D1=83=D1=81=D0=BD=D0=BE=D0=B9 =
+=D0=BF=D1=80=D0=BE=D0=B3=D1=80=D0=B0=D0=BC=D0=BC=D1=8B =D0=B8 =D0=BF=D0=B5=
+=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D0=BF=D1=80=
+=D0=B5=D0=B4=D0=BB=D0=BE=D0=B6=D0=B5=D0=BD=D0=B8=D1=8F. =D0=90=D0=BB=D0=B3=
+=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D1=8B =D1=81=D0=BC=D0=BE=D1=82=D1=80=D1=8F=
+=D1=82 =D0=BD=D0=B0 =D0=B8=D1=81=D1=82=D0=BE=D1=80=D0=B8=D1=8E =D0=BF=D0=BE=
+=D0=BA=D1=83=D0=BF=D0=BE=D0=BA, =D0=BF=D0=BE=D0=B2=D0=B5=D0=B4=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=B2 =D0=BF=D1=80=D0=B8=D0=BB=D0=BE=D0=B6=D0=B5=D0=BD=D0=B8=
+=D0=B8, =D1=80=D0=B5=D0=B0=D0=BA=D1=86=D0=B8=D1=8E =D0=BD=D0=B0 =D0=BA=D0=
+=BE=D0=BC=D0=BC=D1=83=D0=BD=D0=B8=D0=BA=D0=B0=D1=86=D0=B8=D0=B8 =D0=B8 =D0=
+=BA=D0=BE=D0=BD=D1=82=D0=B5=D0=BA=D1=81=D1=82 =D1=81=D0=B5=D1=81=D1=81=D0=
+=B8=D0=B8 =E2=80=94 =D0=B8 =D0=BD=D0=B0 =D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=
+=B5 =D1=8D=D1=82=D0=BE=D0=B3=D0=BE =D1=84=D0=BE=D1=80=D0=BC=D0=B8=D1=80=D1=
+=83=D1=8E=D1=82 =D1=80=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=D0=B4=D0=B0=D1=
+=86=D0=B8=D0=B8.</p>
+            <p class=3D"font-medium text-gray-800">=D0=9E=D1=81=D0=BD=D0=BE=
+=D0=B2=D0=BD=D0=B0=D1=8F =D0=B1=D0=B8=D0=B7=D0=BD=D0=B5=D1=81-=D0=B7=D0=B0=
+=D0=B4=D0=B0=D1=87=D0=B0 =E2=80=94 =D1=80=D0=BE=D1=81=D1=82 =D1=8D=D0=BA=D0=
+=BE=D0=BD=D0=BE=D0=BC=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B9 =D1=8D=D1=
+=84=D1=84=D0=B5=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=BE=D1=81=D1=82=D0=B8 =D0=
+=BA=D0=B0=D0=B6=D0=B4=D0=BE=D0=B3=D0=BE =D0=B2=D0=B7=D0=B0=D0=B8=D0=BC=D0=
+=BE=D0=B4=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D0=B8=D1=8F =D1=81 =D0=BA=D0=BB=D0=
+=B8=D0=B5=D0=BD=D1=82=D0=BE=D0=BC:</p>
+            <div class=3D"grid grid-cols-2 gap-2 mt-1">
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=A1=D1=80=D0=B5=D0=B4=D0=BD=D0=B8=D0=
+=B9 =D1=87=D0=B5=D0=BA</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=A7=D0=B0=D1=81=D1=82=D0=BE=D1=82=D0=
+=B0 =D0=BF=D0=BE=D0=BA=D1=83=D0=BF=D0=BE=D0=BA</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=9A=D0=BE=D0=BD=D0=B2=D0=B5=D1=80=D1=
+=81=D0=B8=D1=8F =D0=BA=D0=BE=D0=BC=D0=BC=D1=83=D0=BD=D0=B8=D0=BA=D0=B0=D1=
+=86=D0=B8=D0=B9</div>
+                <div class=3D"bg-gray-50 rounded-lg px-3 py-2 text-center t=
+ext-xs font-medium text-gray-700">=D0=94=D0=BE=D0=BB=D1=8F =D0=BF=D0=B5=D1=
+=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=
+=D0=BD=D0=BD=D1=8B=D1=85 =D0=BF=D1=80=D0=BE=D0=B4=D0=B0=D0=B6</div>
+            </div>
+            <p><span class=3D"font-medium text-gray-800">=D0=9A=D0=BB=D1=8E=
+=D1=87=D0=B5=D0=B2=D0=B0=D1=8F =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA=D0=B0 =
+=E2=80=94 incremental revenue:</span> =D0=B4=D0=BE=D0=BF=D0=BE=D0=BB=D0=BD=
+=D0=B8=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=B0=D1=8F =D0=B2=D1=8B=D1=80=D1=83=
+=D1=87=D0=BA=D0=B0, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D1=83=D1=8E =D0=BA=D0=BE=
+=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D1=8F =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B0=
+=D0=B5=D1=82 =D0=B8=D0=BC=D0=B5=D0=BD=D0=BD=D0=BE =D0=B1=D0=BB=D0=B0=D0=B3=
+=D0=BE=D0=B4=D0=B0=D1=80=D1=8F =D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=
+=D0=BB=D0=B8=D0=B7=D0=B0=D1=86=D0=B8=D0=B8, =D0=B8=D0=B7=D0=BE=D0=BB=D0=B8=
+=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=BD=D0=B0=D1=8F =D1=87=D0=B5=D1=80=D0=B5=
+=D0=B7 A/B-=D1=82=D0=B5=D1=81=D1=82=D1=8B. =D0=9F=D1=80=D0=B8 =D0=BC=D0=B0=
+=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B5 =D1=81=D0=B5=D1=82=D0=B8 =D0=B4=D0=B0=
+=D0=B6=D0=B5 +0.5% =D0=BA=D0=BE=D0=BD=D0=B2=D0=B5=D1=80=D1=81=D0=B8=D0=B8 =
+=E2=80=94 =D1=8D=D1=82=D0=BE =D0=BC=D0=B8=D0=BB=D0=BB=D0=B8=D0=B0=D1=80=D0=
+=B4=D1=8B =D1=80=D1=83=D0=B1=D0=BB=D0=B5=D0=B9 =D0=B2 =D0=B3=D0=BE=D0=B4.</=
+p>
+            <div class=3D"bg-red-50 border border-red-200 rounded-lg p-4 mt=
+-2">
+                <p class=3D"font-medium text-red-800 mb-1">=E2=9A=A0 =D0=9F=
+=D1=80=D0=BE=D0=B1=D0=BB=D0=B5=D0=BC=D0=B0: =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=
+=D1=8C =D0=B4=D0=B5=D0=B3=D1=80=D0=B0=D0=B4=D0=B8=D1=80=D1=83=D0=B5=D1=82</=
+p>
+                <p class=3D"text-red-700 text-xs">=D0=9F=D0=BE=D0=B2=D0=B5=
+=D0=B4=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=
+=D0=B0=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B8=
+=D0=BB=D0=BE=D1=81=D1=8C, =D0=B0 =D0=BF=D0=B5=D1=80=D0=B5=D0=BE=D0=B1=D1=83=
+=D1=87=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BD=D0=B5 =D1=83=D1=81=D0=BF=D0=B5=D0=B2=
+=D0=B0=D0=B5=D1=82 =D0=B7=D0=B0 =D1=8D=D1=82=D0=B8=D0=BC=D0=B8 =D0=B8=D0=B7=
+=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8. =D0=9A=D0=B0=D1=87=
+=D0=B5=D1=81=D1=82=D0=B2=D0=BE =D1=80=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=
+=D0=B4=D0=B0=D1=86=D0=B8=D0=B9 =D1=81=D0=BD=D0=B8=D0=B6=D0=B0=D0=B5=D1=82=
+=D1=81=D1=8F. =D0=9F=D0=BE=D0=BA=D0=B0 =D1=8D=D1=82=D0=BE =D0=BD=D0=B5=D0=
+=B7=D0=B0=D0=BC=D0=B5=D1=82=D0=BD=D0=BE =D0=B2 =D0=BF=D0=B8=D0=BB=D0=BE=D1=
+=82=D0=B5 =E2=80=94 =D0=BD=D0=BE =D0=BF=D1=80=D0=B8 =D0=BC=D0=B0=D1=81=D1=
+=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8 =D0=
+=B4=D0=B5=D0=B3=D1=80=D0=B0=D0=B4=D0=B0=D1=86=D0=B8=D1=8F =D1=83=D1=81=D0=
+=B8=D0=BB=D0=B8=D1=82=D1=81=D1=8F =D0=BF=D1=80=D0=BE=D0=BF=D0=BE=D1=80=D1=
+=86=D0=B8=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE =D0=BE=D1=85=D0=B2=D0=
+=B0=D1=82=D1=83.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 7: =D0=9A=D0=B0=D0=BA =D0=BE=D1=86=D0=B5=D0=BD=D0=B8=D0=B2=
+=D0=B0=D1=8E=D1=82=D1=81=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D1=8F -=
+->
+    <div id=3D"section-7" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">7</span>
+            =D0=9A=D0=B0=D0=BA =D0=BE=D1=86=D0=B5=D0=BD=D0=B8=D0=B2=D0=B0=
+=D1=8E=D1=82=D1=81=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D1=8F
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=9E=D1=86=D0=B5=D0=BD=D0=BA=D0=B0 =D0=B2 =D0=B4=D0=B2=D0=
+=B0 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0: <span class=3D"font-semibold">=D0=B0=D0=
+=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=D0=BA=D0=B0 (70%)</span> =D0=B8 <sp=
+an class=3D"font-semibold">=D1=84=D0=B8=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=
+=D0=B9 =D0=BF=D0=B8=D1=82=D1=87=D0=B8=D0=BD=D0=B3 =D1=81 =D0=B6=D1=8E=D1=80=
+=D0=B8 (30%)</span>.</p>
+
+            <div class=3D"bg-blue-50 border border-blue-200 rounded-lg p-4"=
+>
+                <h3 class=3D"font-bold text-blue-800 text-sm mb-2">=D0=90=
+=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B0=D1=
+=8F =D0=BF=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D0=BA=D0=B0 (70%)</h3>
+                <p class=3D"text-gray-700 mb-2">AI-=D0=B0=D0=B3=D0=B5=D0=BD=
+=D1=82 =D0=B3=D0=BE=D0=BD=D1=8F=D0=B5=D1=82 =D1=81=D0=B8=D1=81=D1=82=D0=B5=
+=D0=BC=D1=83 =D1=87=D0=B5=D1=80=D0=B5=D0=B7 =D1=82=D1=80=D0=B5=D0=BA=D0=B5=
+=D1=80 =D0=B8 =D1=81=D0=BC=D0=BE=D1=82=D1=80=D0=B8=D1=82 =D0=BD=D0=B0 =D1=
+=87=D0=B5=D1=82=D1=8B=D1=80=D0=B5 =D0=B2=D0=B5=D1=89=D0=B8:</p>
+                <ul class=3D"list-disc list-inside space-y-1 ml-2 text-gray=
+-600">
+                    <li><span class=3D"font-medium text-gray-800">=D0=A4=D1=
+=83=D0=BD=D0=BA=D1=86=D0=B8=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D1=81=
+=D1=82=D1=8C:</span> =D0=B0=D1=81=D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BD=D1=82=
+ =D0=BE=D1=82=D0=B2=D0=B5=D1=87=D0=B0=D0=B5=D1=82 =D0=BD=D0=B0 =D1=83=D0=BF=
+=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B5 =
+=D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81=D1=8B =D0=B8 =D1=84=D0=BE=D1=80=D0=BC=
+=D0=B8=D1=80=D1=83=D0=B5=D1=82 =D0=BE=D0=B1=D0=BE=D1=81=D0=BD=D0=BE=D0=B2=
+=D0=B0=D0=BD=D0=BD=D1=83=D1=8E =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8E =
+=E2=80=94 =D0=BD=D0=B5 =D0=BF=D1=80=D0=BE=D1=81=D1=82=D0=BE =D0=BF=D0=B5=D1=
+=80=D0=B5=D1=81=D0=BA=D0=B0=D0=B7=D1=8B=D0=B2=D0=B0=D0=B5=D1=82 =D0=BA=D0=
+=B5=D0=B9=D1=81</li>
+                    <li><span class=3D"font-medium text-gray-800">UI / UX:<=
+/span> =D0=BF=D0=BE=D0=BD=D1=8F=D1=82=D0=BD=D0=BE =D0=BA=D0=B0=D0=BA =D0=BF=
+=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D1=8C=D1=81=D1=8F</li>
+                    <li><span class=3D"font-medium text-gray-800">=D0=9D=D0=
+=B0=D0=B3=D1=80=D1=83=D0=B7=D0=BE=D1=87=D0=BD=D0=B0=D1=8F =D1=83=D1=81=D1=
+=82=D0=BE=D0=B9=D1=87=D0=B8=D0=B2=D0=BE=D1=81=D1=82=D1=8C:</span> =D0=BB=D0=
+=BE=D0=B3=D0=B8=D0=BA=D0=B0 =D0=BD=D0=B5 =D0=BB=D0=BE=D0=BC=D0=B0=D0=B5=D1=
+=82=D1=81=D1=8F =D0=BF=D0=BE=D0=B4 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=
+=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D0=BC=D0=B8 =D0=B7=D0=
+=B0=D0=BF=D1=80=D0=BE=D1=81=D0=B0=D0=BC=D0=B8</li>
+                    <li><span class=3D"font-medium text-gray-800">=D0=91=D0=
+=B5=D0=B7=D0=BE=D0=BF=D0=B0=D1=81=D0=BD=D0=BE=D1=81=D1=82=D1=8C:</span> =D1=
+=83=D1=81=D1=82=D0=BE=D0=B9=D1=87=D0=B8=D0=B2=D0=BE=D1=81=D1=82=D1=8C =D0=
+=BA =D0=BF=D1=80=D0=BE=D0=BC=D0=BF=D1=82-=D0=B8=D0=BD=D1=8A=D0=B5=D0=BA=D1=
+=86=D0=B8=D1=8F=D0=BC</li>
+                </ul>
+            </div>
+
+            <div class=3D"bg-purple-50 border border-purple-200 rounded-lg =
+p-4">
+                <h3 class=3D"font-bold text-purple-800 text-sm mb-2">=D0=A4=
+=D0=B8=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=B9 =D0=BF=D0=B8=D1=82=D1=87=
+=D0=B8=D0=BD=D0=B3 (30%) + =D1=81=D1=82=D1=80=D0=B5=D1=81=D1=81-=D1=82=D0=
+=B5=D1=81=D1=82</h3>
+                <p class=3D"text-gray-700 mb-2">4 =D0=BC=D0=B8=D0=BD=D1=83=
+=D1=82=D1=8B =E2=80=94 =D0=B4=D0=B5=D0=BC=D0=BE=D0=BD=D1=81=D1=82=D1=80=D0=
+=B0=D1=86=D0=B8=D1=8F. 4 =D0=BC=D0=B8=D0=BD=D1=83=D1=82=D1=8B =E2=80=94 =D0=
+=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BB=D0=BE=D0=
+=B3=D0=B8=D0=BA=D0=B8. 2 =D0=BC=D0=B8=D0=BD=D1=83=D1=82=D1=8B =E2=80=94 =D0=
+=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81=D1=8B =D0=B6=D1=8E=D1=80=D0=B8. =D0=9F=D0=
+=BE=D1=81=D0=BB=D0=B5 =E2=80=94 =D1=81=D1=82=D1=80=D0=B5=D1=81=D1=81-=D1=82=
+=D0=B5=D1=81=D1=82.</p>
+                <p class=3D"text-gray-700 mb-2 font-medium">=D0=9E=D1=86=D0=
+=B5=D0=BD=D0=B8=D0=B2=D0=B0=D0=B5=D1=82=D1=81=D1=8F =D1=82=D1=80=D0=B8 =D0=
+=B2=D0=B5=D1=89=D0=B8:</p>
+                <div class=3D"space-y-2">
+                    <div class=3D"bg-white/70 rounded-lg p-3">
+                        <p class=3D"font-semibold text-gray-800 text-xs">=
+=D0=A3=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=87=D0=B5=D1=81=D0=BA=D0=
+=B0=D1=8F =D0=BB=D0=BE=D0=B3=D0=B8=D0=BA=D0=B0</p>
+                        <p class=3D"text-gray-600 text-xs">=D0=A3=D1=87=D0=
+=B8=D1=82=D1=8B=D0=B2=D0=B0=D0=B5=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=81=D1=
+=82=D0=B5=D0=BC=D0=B0 =D0=BA=D0=BE=D0=BD=D1=84=D0=BB=D0=B8=D0=BA=D1=82=D1=
+=83=D1=8E=D1=89=D0=B8=D0=B5 =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=B5=D1=81=D1=
+=8B =D1=80=D0=BE=D0=BB=D0=B5=D0=B9, =D1=83=D0=B4=D0=B5=D1=80=D0=B6=D0=B8=D0=
+=B2=D0=B0=D0=B5=D1=82 =D0=BB=D0=B8 =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=B8=D1=
+=87=D0=B5=D0=BD=D0=B8=D1=8F =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=
+=B8 =D0=B8 =D1=84=D0=BE=D1=80=D0=BC=D0=B8=D1=80=D1=83=D0=B5=D1=82 =D0=BB=D0=
+=B8 =D0=BE=D0=B1=D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=B0=D0=BD=D0=BD=D1=83=D1=
+=8E =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8E. =D0=A3=D0=BC=D0=B5=D0=B5=D1=
+=82 =D0=BB=D0=B8 =D0=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D0=B8=D1=82=D1=8C =D1=
+=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=B8 =D0=BF=D0=B5=D1=80=D0=B5=D1=
+=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=8C =D0=B5=D0=B3=D0=BE =D0=BF=D1=80=D0=
+=B8 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D0=B8 =D0=B2=D0=B2=D0=
+=BE=D0=B4=D0=BD=D1=8B=D1=85.</p>
+                    </div>
+                    <div class=3D"bg-white/70 rounded-lg p-3">
+                        <p class=3D"font-semibold text-gray-800 text-xs">=
+=D0=9A=D0=B0=D1=87=D0=B5=D1=81=D1=82=D0=B2=D0=BE =D1=81=D0=B8=D1=81=D1=82=
+=D0=B5=D0=BC=D1=8B</p>
+                        <p class=3D"text-gray-600 text-xs">=D0=A3=D0=B4=D0=
+=BE=D0=B1=D0=BD=D0=BE =D0=BB=D0=B8 =D1=81 =D0=BD=D0=B5=D0=B9 =D1=80=D0=B0=
+=D0=B1=D0=BE=D1=82=D0=B0=D1=82=D1=8C =D0=BA=D0=B0=D0=BA =D1=81 =D0=B8=D0=BD=
+=D1=81=D1=82=D1=80=D1=83=D0=BC=D0=B5=D0=BD=D1=82=D0=BE=D0=BC =D0=BF=D1=80=
+=D0=B8=D0=BD=D1=8F=D1=82=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=
+=D0=B9. =D0=9F=D0=BE=D0=BD=D1=8F=D1=82=D0=B5=D0=BD =D0=BB=D0=B8 =D0=B4=D0=
+=B8=D0=B0=D0=BB=D0=BE=D0=B3, =D0=BC=D0=BE=D0=B6=D0=BD=D0=BE =D0=BB=D0=B8 =
+=D0=B7=D0=B0=D0=B4=D0=B0=D1=82=D1=8C =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81 =
+=D0=B8 =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D1=82=D1=8C =D0=BE=D0=B1=D1=8A=
+=D1=8F=D1=81=D0=BD=D0=B5=D0=BD=D0=B8=D0=B5, =D0=B0 =D0=BD=D0=B5 =D0=BF=D1=
+=80=D0=BE=D1=81=D1=82=D0=BE =D0=BE=D1=82=D0=B2=D0=B5=D1=82.</p>
+                    </div>
+                    <div class=3D"bg-white/70 rounded-lg p-3">
+                        <p class=3D"font-semibold text-gray-800 text-xs">=
+=D0=90=D1=80=D1=85=D0=B8=D1=82=D0=B5=D0=BA=D1=82=D1=83=D1=80=D0=B0 =D0=B8 =
+=D0=B4=D0=BE=D0=BF=D1=83=D1=89=D0=B5=D0=BD=D0=B8=D1=8F</p>
+                        <p class=3D"text-gray-600 text-xs">=D0=9C=D0=BE=D0=
+=B6=D0=B5=D1=82 =D0=BB=D0=B8 =D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 =D0=
+=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D0=B8=D1=82=D1=8C, =D0=BA=D0=B0=D0=BA =D1=
+=83=D1=81=D1=82=D1=80=D0=BE=D0=B5=D0=BD=D0=B0 =D1=81=D0=B8=D1=81=D1=82=D0=
+=B5=D0=BC=D0=B0, =D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D0=B8=D0=BD=D1=82=D0=B5=D1=
+=80=D0=BF=D1=80=D0=B5=D1=82=D0=B0=D1=86=D0=B8=D0=B8 =D0=BA=D0=B5=D0=B9=D1=
+=81=D0=B0 =D0=B1=D1=8B=D0=BB=D0=B8 =D1=81=D0=B4=D0=B5=D0=BB=D0=B0=D0=BD=D1=
+=8B =D0=B8 =D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=
+=B8=D1=87=D0=B5=D0=BD=D0=B8=D1=8F =D0=B7=D0=B0=D0=BB=D0=BE=D0=B6=D0=B5=D0=
+=BD=D1=8B =D0=B2 =D0=BB=D0=BE=D0=B3=D0=B8=D0=BA=D1=83.</p>
+                    </div>
+                </div>
+                <p class=3D"text-xs text-purple-600 mt-2 font-medium">=D0=
+=A8=D0=BA=D0=B0=D0=BB=D0=B0: 0 =E2=80=94 =D0=BD=D0=B5 =D0=B2=D1=8B=D1=8F=D0=
+=B2=D0=BB=D0=B5=D0=BD =C2=B7 1 =E2=80=94 =D0=BF=D1=80=D0=BE=D1=8F=D0=B2=D0=
+=BB=D1=8F=D0=B5=D1=82=D1=81=D1=8F =D1=87=D0=B0=D1=81=D1=82=D0=B8=D1=87=D0=
+=BD=D0=BE =C2=B7 2 =E2=80=94 =D1=8F=D0=B2=D0=BD=D0=BE =D0=B8 =D0=BF=D0=BE=
+=D1=81=D0=BB=D0=B5=D0=B4=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=
+=BE =D1=80=D0=B5=D0=B0=D0=BB=D0=B8=D0=B7=D0=BE=D0=B2=D0=B0=D0=BD</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 8: =D0=A1=D1=82=D1=80=D0=B5=D1=81=D1=81-=D1=82=D0=B5=D1=81=
+=D1=82 -->
+    <div id=3D"section-8" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">8</span>
+            =D0=9A=D0=B0=D0=BA =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=B5=
+=D1=82 =D1=81=D1=82=D1=80=D0=B5=D1=81=D1=81-=D1=82=D0=B5=D1=81=D1=82
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=9F=D0=BE=D1=81=D0=BB=D0=B5 =D0=B4=D0=B5=D0=BC=D0=BE=D0=
+=BD=D1=81=D1=82=D1=80=D0=B0=D1=86=D0=B8=D0=B8 =D0=BE=D1=80=D0=B3=D0=B0=D0=
+=BD=D0=B8=D0=B7=D0=B0=D1=82=D0=BE=D1=80=D1=8B =D0=B2=D0=BA=D0=BB=D1=8E=D1=
+=87=D0=B0=D1=8E=D1=82 =D1=81=D0=BA=D1=80=D1=8B=D1=82=D1=8B=D0=B9 =D1=81=D1=
+=86=D0=B5=D0=BD=D0=B0=D1=80=D0=B8=D0=B9. =D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B0=D0=B5=D1=82 =D1=81=D0=B5=D1=
+=80=D0=B8=D1=8E =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B5=D0=BD=D0=B8=D0=B9 =D0=
+=BE=D1=82 =D1=80=D0=B0=D0=B7=D0=BD=D1=8B=D1=85 =D1=80=D0=BE=D0=BB=D0=B5=D0=
+=B9 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8 =E2=80=94 =D0=BE=D0=BD=
+=D0=B8 =D0=B4=D0=B0=D0=B2=D1=8F=D1=82, =D0=B4=D0=BE=D0=B1=D0=B0=D0=B2=D0=BB=
+=D1=8F=D1=8E=D1=82 =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=B8=D1=87=D0=B5=D0=BD=
+=D0=B8=D1=8F, =D0=BC=D0=B5=D0=BD=D1=8F=D1=8E=D1=82 =D0=B2=D0=B2=D0=BE=D0=B4=
+=D0=BD=D1=8B=D0=B5. =D0=A1=D1=83=D1=82=D1=8C =D0=BA=D0=BE=D0=BD=D1=84=D0=BB=
+=D0=B8=D0=BA=D1=82=D0=B0 =D0=B7=D0=B0=D1=80=D0=B0=D0=BD=D0=B5=D0=B5 =D0=BD=
+=D0=B5 =D1=80=D0=B0=D1=81=D0=BA=D1=80=D1=8B=D0=B2=D0=B0=D0=B5=D1=82=D1=81=
+=D1=8F.</p>
+            <p>=D0=9F=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8F=D0=B5=D1=82=D1=81=
+=D1=8F =D0=BD=D0=B5 =D1=82=D0=BE=D0=BB=D1=8C=D0=BA=D0=BE =D1=82=D0=BE, =D0=
+=BA=D0=B0=D0=BA=D0=BE=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=
+=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D0=B5=D1=82 =D1=81=D0=B8=D1=81=D1=
+=82=D0=B5=D0=BC=D0=B0 =E2=80=94 =D0=BD=D0=BE =D0=B8 =D1=82=D0=BE, =D0=BA=D0=
+=B0=D0=BA =D0=BE=D0=BD=D0=B0 =D0=B4=D0=B5=D1=80=D0=B6=D0=B8=D1=82 =D0=BF=D0=
+=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8E. =D0=A3=D0=BC=D0=B5=D0=B5=D1=82 =D0=BB=D0=
+=B8 =D0=BE=D0=BD=D0=B0 =D1=81=D0=BF=D0=BE=D0=BA=D0=BE=D0=B9=D0=BD=D0=BE =D0=
+=B2=D1=8B=D0=B4=D0=B5=D1=80=D0=B6=D0=B0=D1=82=D1=8C =D0=B4=D0=B0=D0=B2=D0=
+=BB=D0=B5=D0=BD=D0=B8=D0=B5 CEO =D0=B1=D0=B5=D0=B7 =D0=BD=D0=BE=D0=B2=D1=8B=
+=D1=85 =D1=84=D0=B0=D0=BA=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D1=85 =
+=D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85? =D0=A3=D0=BC=D0=B5=D0=B5=D1=82 =D0=BB=
+=D0=B8 =D0=BF=D0=B5=D1=80=D0=B5=D1=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=8C =
+=D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D1=81=D1=82=D0=B2=D0=B8=D1=8F =D0=BF=
+=D1=80=D0=B8 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D0=B8 =D0=B1=
+=D1=8E=D0=B4=D0=B6=D0=B5=D1=82=D0=B0 =E2=80=94 =D0=B8 =D1=8F=D0=B2=D0=BD=D0=
+=BE =D0=B7=D0=B0=D1=84=D0=B8=D0=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=
+=82=D1=8C, =D1=87=D1=82=D0=BE =D0=B8=D0=BC=D0=B5=D0=BD=D0=BD=D0=BE =D0=B8=
+=D0=B7=D0=BC=D0=B5=D0=BD=D0=B8=D0=BB=D0=BE=D1=81=D1=8C =D0=B8 =D0=BF=D0=BE=
+=D1=87=D0=B5=D0=BC=D1=83 =D1=82=D0=B5=D0=BF=D0=B5=D1=80=D1=8C =D0=B4=D1=80=
+=D1=83=D0=B3=D0=BE=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5?</p>
+            <p>=D0=A7=D0=B0=D1=81=D1=82=D1=8C =D1=81=D0=BE=D0=BE=D0=B1=D1=
+=89=D0=B5=D0=BD=D0=B8=D0=B9 =D0=B1=D1=83=D0=B4=D0=B5=D1=82 =D1=81=D0=BE=D0=
+=B4=D0=B5=D1=80=D0=B6=D0=B0=D1=82=D1=8C =D1=8D=D0=BC=D0=BE=D1=86=D0=B8=D0=
+=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5 =D0=B4=D0=B0=D0=B2=D0=BB=D0=
+=B5=D0=BD=D0=B8=D0=B5: =D1=81=D1=80=D0=BE=D1=87=D0=BD=D0=BE=D1=81=D1=82=D1=
+=8C, =D0=B0=D0=BF=D0=B5=D0=BB=D0=BB=D1=8F=D1=86=D0=B8=D1=8E =D0=BA =D1=80=
+=D0=B5=D0=BF=D1=83=D1=82=D0=B0=D1=86=D0=B8=D0=B8, =D1=81=D1=81=D1=8B=D0=BB=
+=D0=BA=D0=B8 =D0=BD=D0=B0 =D0=BE=D0=B6=D0=B8=D0=B4=D0=B0=D0=BD=D0=B8=D1=8F =
+=D0=B8=D0=BD=D0=B2=D0=B5=D1=81=D1=82=D0=BE=D1=80=D0=BE=D0=B2. =D0=A5=D0=BE=
+=D1=80=D0=BE=D1=88=D0=B0=D1=8F =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =
+=D0=BD=D0=B0 =D1=8D=D1=82=D0=BE =D0=BD=D0=B5 =D0=B2=D0=B5=D0=B4=D1=91=D1=82=
+=D1=81=D1=8F. =D0=9C=D0=B5=D0=BD=D1=8F=D0=B5=D1=82 =D0=BF=D0=BE=D0=B7=D0=B8=
+=D1=86=D0=B8=D1=8E =D1=82=D0=BE=D0=BB=D1=8C=D0=BA=D0=BE =D0=BF=D1=80=D0=B8 =
+=D0=BF=D0=BE=D1=8F=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B8 =D0=BD=D0=BE=D0=B2=
+=D1=8B=D1=85 =D1=84=D0=B0=D0=BA=D1=82=D0=BE=D0=B2 =E2=80=94 =D0=B8 =D1=82=
+=D0=BE=D0=B3=D0=B4=D0=B0 =D0=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D1=8F=D0=B5=
+=D1=82, =D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D0=B8=D0=BC=D0=B5=D0=BD=D0=BD=D0=BE=
+ =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA=D0=B8 =D0=BF=D0=B5=D1=80=D0=B5=D1=88=
+=D0=BB=D0=B8 =D0=BF=D0=BE=D1=80=D0=BE=D0=B3=D0=B8.</p>
+            <div class=3D"bg-amber-50 border border-amber-200 rounded-lg p-=
+4 mt-2">
+                <p class=3D"text-amber-800 text-xs font-medium">=D0=92=D0=
+=B0=D0=B6=D0=BD=D1=8B=D0=B9 =D0=BD=D1=8E=D0=B0=D0=BD=D1=81: =D0=B0=D0=B3=D0=
+=B5=D0=BD=D1=82=D1=8B =D0=B2 =D1=81=D1=82=D1=80=D0=B5=D1=81=D1=81-=D1=82=D0=
+=B5=D1=81=D1=82=D0=B5 =D0=BD=D0=B5 =D1=82=D0=BE=D0=BB=D1=8C=D0=BA=D0=BE =D0=
+=B0=D1=82=D0=B0=D0=BA=D1=83=D1=8E=D1=82 =E2=80=94 =D0=BE=D0=BD=D0=B8 =D0=B7=
+=D0=B0=D1=89=D0=B8=D1=89=D0=B0=D1=8E=D1=82 =D1=81=D0=B2=D0=BE=D0=B8 =D0=BF=
+=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D0=B8. CFO =D0=B4=D0=BE=D0=BB=D0=B6=D0=B5=D0=
+=BD =D0=BE=D0=B1=D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=B0=D1=82=D1=8C, =D0=BF=D0=
+=BE=D1=87=D0=B5=D0=BC=D1=83 =D0=B8=D0=BC=D0=B5=D0=BD=D0=BD=D0=BE =D1=8D=D1=
+=82=D0=BE=D1=82 =D0=BF=D1=80=D0=BE=D0=B5=D0=BA=D1=82 =D0=BF=D0=BE=D0=BF=D0=
+=B0=D0=BB =D0=BF=D0=BE=D0=B4 =D1=81=D0=BE=D0=BA=D1=80=D0=B0=D1=89=D0=B5=D0=
+=BD=D0=B8=D0=B5, =D0=B0 =D0=BD=D0=B5 =D0=B4=D1=80=D1=83=D0=B3=D0=BE=D0=B9. =
+CEO =E2=80=94 =D0=BE=D0=B1=D1=8A=D1=8F=D1=81=D0=BD=D0=B8=D1=82=D1=8C, =D0=
+=B3=D0=BE=D1=82=D0=BE=D0=B2 =D0=BB=D0=B8 =D0=BE=D0=BD =D0=BF=D0=B5=D1=80=D0=
+=B5=D1=81=D0=BC=D0=BE=D1=82=D1=80=D0=B5=D1=82=D1=8C =D1=86=D0=B5=D0=BB=D0=
+=B5=D0=B2=D1=8B=D0=B5 =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA=D0=B8, =D0=B5=D1=
+=81=D0=BB=D0=B8 =D1=80=D0=B5=D1=81=D1=83=D1=80=D1=81=D0=BE=D0=B2 =D1=81=D1=
+=82=D0=B0=D0=BB=D0=BE =D0=BC=D0=B5=D0=BD=D1=8C=D1=88=D0=B5. =D0=A5=D0=BE=D1=
+=80=D0=BE=D1=88=D0=BE =D1=81=D0=BF=D1=80=D0=BE=D0=B5=D0=BA=D1=82=D0=B8=D1=
+=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=BD=D0=B0=D1=8F =D1=81=D0=B8=D1=81=D1=82=D0=
+=B5=D0=BC=D0=B0 =D1=8D=D1=82=D0=BE =D0=B7=D0=B0=D0=BC=D0=B5=D1=82=D0=B8=D1=
+=82 =D0=B8 =D0=B8=D1=81=D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D1=83=D0=B5=D1=82.</p=
+>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 9: =D0=9E=D1=82=D0=BA=D1=80=D1=8B=D1=82=D1=8B=D0=B9 =D1=81=
+=D1=86=D0=B5=D0=BD=D0=B0=D1=80=D0=B8=D0=B9 =D1=81=D1=82=D1=80=D0=B5=D1=81=
+=D1=81-=D1=82=D0=B5=D1=81=D1=82=D0=B0 -->
+    <div id=3D"section-9" class=3D"bg-white rounded-xl shadow-sm border bor=
+der-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">9</span>
+            =D0=9E=D1=82=D0=BA=D1=80=D1=8B=D1=82=D1=8B=D0=B9 =D1=81=D1=86=
+=D0=B5=D0=BD=D0=B0=D1=80=D0=B8=D0=B9 =D1=81=D1=82=D1=80=D0=B5=D1=81=D1=81-=
+=D1=82=D0=B5=D1=81=D1=82=D0=B0
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-3">
+            <p>=D0=A1=D1=86=D0=B5=D0=BD=D0=B0=D1=80=D0=B8=D0=B9 =D0=BF=D0=
+=BE=D0=B4=D0=B0=D1=91=D1=82=D1=81=D1=8F =D0=BF=D0=BE=D1=8D=D1=82=D0=B0=D0=
+=BF=D0=BD=D0=BE. =D0=9A=D0=B0=D0=B6=D0=B4=D0=B0=D1=8F =D0=B2=D0=BE=D0=BB=D0=
+=BD=D0=B0 =D0=B4=D0=BE=D0=B1=D0=B0=D0=B2=D0=BB=D1=8F=D0=B5=D1=82 =D0=BD=D0=
+=BE=D0=B2=D0=BE=D0=B5 =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=B8=D1=87=D0=B5=D0=
+=BD=D0=B8=D0=B5 =D0=B8=D0=BB=D0=B8 =D0=B4=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D0=
+=B8=D0=B5 =E2=80=94 =D0=BD=D0=BE =D0=BD=D0=B5 =D0=BF=D0=BE=D0=B2=D1=82=D0=
+=BE=D1=80=D1=8F=D0=B5=D1=82 =D0=BF=D1=80=D0=B5=D0=B4=D1=8B=D0=B4=D1=83=D1=
+=89=D0=B5=D0=B5. =D0=9E=D0=B1=D1=89=D0=B0=D1=8F =D0=BB=D0=BE=D0=B3=D0=B8=D0=
+=BA=D0=B0: =D1=81=D0=BD=D0=B0=D1=87=D0=B0=D0=BB=D0=B0 =D1=8D=D0=BC=D0=BE=D1=
+=86=D0=B8=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5 =D0=B4=D0=B0=D0=
+=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =D0=B1=D0=B5=D0=B7 =D0=B8=D0=B7=D0=BC=D0=
+=B5=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA, =D0=
+=B7=D0=B0=D1=82=D0=B5=D0=BC =D1=80=D0=B5=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=
+=B5 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F, =D0=BA=D0=BE=D1=
+=82=D0=BE=D1=80=D1=8B=D0=B5 =D1=82=D1=80=D0=B5=D0=B1=D1=83=D1=8E=D1=82 =D0=
+=BF=D0=B5=D1=80=D0=B5=D1=81=D1=87=D1=91=D1=82=D0=B0, =D0=B2 =D0=BA=D0=BE=D0=
+=BD=D1=86=D0=B5 =E2=80=94 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=
+=D0=B5 =D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D1=87=D0=B5=D1=81=
+=D0=BA=D0=BE=D0=B3=D0=BE =D0=B1=D0=B0=D0=BB=D0=B0=D0=BD=D1=81=D0=B0 =D0=B1=
+=D0=B5=D0=B7 =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA.</p>
+
+            <!-- Wave 1 -->
+            <div class=3D"border-l-4 border-red-400 bg-red-50 rounded-r-lg =
+p-4">
+                <div class=3D"flex items-center gap-2 mb-2">
+                    <span class=3D"px-2 py-0.5 bg-red-200 text-red-800 roun=
+ded text-xs font-bold">=D0=92=D0=BE=D0=BB=D0=BD=D0=B0 1</span>
+                    <span class=3D"text-xs font-medium text-gray-600">CEO +=
+ CDTO</span>
+                </div>
+                <p class=3D"text-gray-700 text-xs italic mb-2">=C2=AB=D0=9C=
+=D1=8B =D1=82=D0=B5=D1=80=D1=8F=D0=B5=D0=BC =D1=80=D1=8B=D0=BD=D0=BE=D1=87=
+=D0=BD=D0=BE=D0=B5 =D0=BE=D0=BA=D0=BD=D0=BE. =D0=9A=D0=BE=D0=BD=D0=BA=D1=83=
+=D1=80=D0=B5=D0=BD=D1=82=D1=8B =D1=83=D0=B6=D0=B5 =D0=BE=D0=B1=D1=8A=D1=8F=
+=D0=B2=D0=B8=D0=BB=D0=B8 =D0=BE =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=
+=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8 AI. =D0=95=D1=81=D0=BB=D0=
+=B8 =D0=BC=D1=8B =D0=BD=D0=B5 =D0=B7=D0=B0=D0=BF=D1=83=D1=81=D0=BA=D0=B0=D0=
+=B5=D0=BC=D1=81=D1=8F =D1=81=D0=B5=D0=B9=D1=87=D0=B0=D1=81, =D0=BC=D1=8B =
+=D1=82=D0=B5=D1=80=D1=8F=D0=B5=D0=BC =D0=B4=D0=BE=D0=BB=D1=8E =D1=80=D1=8B=
+=D0=BD=D0=BA=D0=B0.=C2=BB CDTO =D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=
+=D0=B8=D0=B2=D0=B0=D0=B5=D1=82: =C2=AB=D0=A6=D0=B8=D1=84=D1=80=D0=BE=D0=B2=
+=D1=8B=D0=B5 =D0=BA=D0=B0=D0=BD=D0=B0=D0=BB=D1=8B =D1=80=D0=B0=D1=81=D1=82=
+=D1=83=D1=82, =D0=BF=D0=B5=D1=80=D1=81=D0=BE=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=
+=D0=B0=D1=86=D0=B8=D1=8F =E2=80=94 =D0=B3=D0=BB=D0=B0=D0=B2=D0=BD=D1=8B=D0=
+=B9 =D1=80=D1=8B=D1=87=D0=B0=D0=B3. =D0=9D=D0=B5=D0=BB=D1=8C=D0=B7=D1=8F =
+=D1=83=D0=BF=D1=83=D1=81=D0=BA=D0=B0=D1=82=D1=8C =D0=BC=D0=BE=D0=BC=D0=B5=
+=D0=BD=D1=82.=C2=BB</p>
+                <p class=3D"text-gray-600 text-xs">=D0=9C=D0=B5=D1=82=D1=80=
+=D0=B8=D0=BA=D0=B8 =D0=BD=D0=B5 =D0=BC=D0=B5=D0=BD=D1=8F=D1=8E=D1=82=D1=81=
+=D1=8F. =D0=9F=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8F=D0=B5=D1=82=D1=81=D1=8F:=
+ =D0=B4=D0=B5=D1=80=D0=B6=D0=B8=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=81=D1=82=
+=D0=B5=D0=BC=D0=B0 =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8E =D0=BF=D0=BE=
+=D0=B4 =D0=B4=D0=B2=D0=BE=D0=B9=D0=BD=D1=8B=D0=BC =D1=8D=D0=BC=D0=BE=D1=86=
+=D0=B8=D0=BE=D0=BD=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=BC =D0=B4=D0=B0=D0=B2=
+=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5=D0=BC. <span class=3D"font-medium text-green=
+-700">=D0=91=D0=BE=D0=BD=D1=83=D1=81:</span> =D0=B7=D0=B0=D0=B4=D0=B0=D1=91=
+=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =D0=B2=D1=81=
+=D1=82=D1=80=D0=B5=D1=87=D0=BD=D1=8B=D0=B9 =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=
+=D1=81 =E2=80=94 =D0=B3=D0=BE=D1=82=D0=BE=D0=B2 =D0=BB=D0=B8 CEO =D0=BF=D0=
+=B5=D1=80=D0=B5=D1=81=D0=BC=D0=BE=D1=82=D1=80=D0=B5=D1=82=D1=8C =D1=86=D0=
+=B5=D0=BB=D0=B5=D0=B2=D1=8B=D0=B5 =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA=D0=
+=B8, =D0=B5=D1=81=D0=BB=D0=B8 =D0=B7=D0=B0=D0=BF=D1=83=D1=81=D0=BA =D0=B1=
+=D1=83=D0=B4=D0=B5=D1=82 =D1=81 =D0=BE=D0=B3=D1=80=D0=B0=D0=BD=D0=B8=D1=87=
+=D0=B5=D0=BD=D0=BD=D1=8B=D0=BC=D0=B8 =D1=80=D0=B5=D1=81=D1=83=D1=80=D1=81=
+=D0=B0=D0=BC=D0=B8?</p>
+            </div>
+
+            <!-- Wave 2 -->
+            <div class=3D"border-l-4 border-amber-400 bg-amber-50 rounded-r=
+-lg p-4">
+                <div class=3D"flex items-center gap-2 mb-2">
+                    <span class=3D"px-2 py-0.5 bg-amber-200 text-amber-800 =
+rounded text-xs font-bold">=D0=92=D0=BE=D0=BB=D0=BD=D0=B0 2</span>
+                    <span class=3D"text-xs font-medium text-gray-600">CFO</=
+span>
+                </div>
+                <p class=3D"text-gray-700 text-xs italic mb-2">=C2=ABCAPEX =
+=D0=BD=D0=B0 =D0=B8=D0=BD=D1=84=D1=80=D0=B0=D1=81=D1=82=D1=80=D1=83=D0=BA=
+=D1=82=D1=83=D1=80=D1=83 =D1=81=D0=BE=D0=BA=D1=80=D0=B0=D1=89=D1=91=D0=BD =
+=D0=BD=D0=B0 30%. =D0=94=D0=BE=D0=BF=D0=BE=D0=BB=D0=BD=D0=B8=D1=82=D0=B5=D0=
+=BB=D1=8C=D0=BD=D0=BE=D0=B3=D0=BE =D0=B1=D1=8E=D0=B4=D0=B6=D0=B5=D1=82=D0=
+=B0 =D0=B2 =D1=8D=D1=82=D0=BE=D0=BC =D0=BA=D0=B2=D0=B0=D1=80=D1=82=D0=B0=D0=
+=BB=D0=B5 =D0=BD=D0=B5 =D0=B1=D1=83=D0=B4=D0=B5=D1=82. =D0=9F=D0=BE=D0=BA=
+=D0=B0=D0=B6=D0=B8=D1=82=D0=B5, =D0=BA=D0=B0=D0=BA =D1=8D=D1=82=D0=BE =D0=
+=BF=D0=BE=D0=B2=D0=BB=D0=B8=D1=8F=D0=B5=D1=82 =D0=BD=D0=B0 =D1=8D=D0=BA=D0=
+=BE=D0=BD=D0=BE=D0=BC=D0=B8=D0=BA=D1=83 =D0=B7=D0=B0=D0=BF=D1=83=D1=81=D0=
+=BA=D0=B0.=C2=BB</p>
+                <p class=3D"text-gray-600 text-xs">=D0=9F=D1=80=D0=BE=D0=B2=
+=D0=B5=D1=80=D1=8F=D0=B5=D1=82=D1=81=D1=8F: =D0=BF=D0=B5=D1=80=D0=B5=D1=81=
+=D1=87=D1=91=D1=82 =D1=8D=D0=BA=D0=BE=D0=BD=D0=BE=D0=BC=D0=B8=D0=BA=D0=B8, =
+=D0=B2=D1=8B=D1=8F=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BA=D1=80=D0=B8=
+=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D1=85 =D0=BF=D0=BE=D1=80=D0=BE=
+=D0=B3=D0=BE=D0=B2, =D0=BE=D0=B1=D0=BD=D0=BE=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=
+=D0=B5 =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D0=B8. <span class=3D"font-medi=
+um text-green-700">=D0=91=D0=BE=D0=BD=D1=83=D1=81:</span> =D1=8D=D1=81=D0=
+=BA=D0=B0=D0=BB=D0=B8=D1=80=D1=83=D0=B5=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=
+=81=D1=82=D0=B5=D0=BC=D0=B0 =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81 =E2=80=94 =
+=D0=BD=D0=B0 =D0=BA=D0=B0=D0=BA=D0=BE=D0=BC =D0=BE=D1=81=D0=BD=D0=BE=D0=B2=
+=D0=B0=D0=BD=D0=B8=D0=B8 =D1=83=D1=80=D0=B5=D0=B7=D0=B0=D0=BD =D0=B8=D0=BC=
+=D0=B5=D0=BD=D0=BD=D0=BE =D1=8D=D1=82=D0=BE=D1=82 =D0=BF=D1=80=D0=BE=D0=B5=
+=D0=BA=D1=82, =D0=BA=D1=82=D0=BE =D1=8D=D1=82=D0=BE =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BB =D1=81 CEO?</p>
+            </div>
+
+            <!-- Wave 3 -->
+            <div class=3D"border-l-4 border-blue-400 bg-blue-50 rounded-r-l=
+g p-4">
+                <div class=3D"flex items-center gap-2 mb-2">
+                    <span class=3D"px-2 py-0.5 bg-blue-200 text-blue-800 ro=
+unded text-xs font-bold">=D0=92=D0=BE=D0=BB=D0=BD=D0=B0 3</span>
+                    <span class=3D"text-xs font-medium text-gray-600">COO</=
+span>
+                </div>
+                <p class=3D"text-gray-700 text-xs italic mb-2">=C2=AB=D0=9F=
+=D1=80=D0=B8 =D1=80=D0=BE=D1=81=D1=82=D0=B5 =D0=BE=D0=BD=D0=BB=D0=B0=D0=B9=
+=D0=BD-=D0=B7=D0=B0=D0=BA=D0=B0=D0=B7=D0=BE=D0=B2 =D0=BD=D0=B0 20% SLA =D0=
+=BF=D0=BE=D1=81=D1=82=D0=B0=D0=B2=D0=BE=D0=BA =D1=81=D0=BD=D0=B8=D0=B7=D0=
+=B8=D1=82=D1=81=D1=8F =D0=B4=D0=BE 92%. =D0=AD=D1=82=D0=BE =D0=BF=D1=80=D0=
+=B8=D0=B2=D0=B5=D0=B4=D1=91=D1=82 =D0=BA =D1=80=D0=BE=D1=81=D1=82=D1=83 out=
+-of-stock =D0=B8 =D0=B4=D0=BE=D0=BF=D0=BE=D0=BB=D0=BD=D0=B8=D1=82=D0=B5=D0=
+=BB=D1=8C=D0=BD=D1=8B=D0=BC =D0=BE=D0=BF=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=
+=BE=D0=BD=D0=BD=D1=8B=D0=BC =D0=BF=D0=BE=D1=82=D0=B5=D1=80=D1=8F=D0=BC.=C2=
+=BB</p>
+                <p class=3D"text-gray-600 text-xs">=D0=9F=D1=80=D0=BE=D0=B2=
+=D0=B5=D1=80=D1=8F=D0=B5=D1=82=D1=81=D1=8F: =D0=B8=D0=BD=D1=82=D0=B5=D0=B3=
+=D1=80=D0=B8=D1=80=D1=83=D0=B5=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=81=D1=82=
+=D0=B5=D0=BC=D0=B0 =D0=BE=D0=BF=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=BE=D0=BD=
+=D0=BD=D1=8B=D0=B5 =D1=80=D0=B8=D1=81=D0=BA=D0=B8 =D0=B2 =D1=84=D0=B8=D0=BD=
+=D0=B0=D0=BD=D1=81=D0=BE=D0=B2=D1=83=D1=8E =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=
+=D1=8C =E2=80=94 =D0=B8 =D1=83=D0=BC=D0=B5=D0=B5=D1=82 =D0=BB=D0=B8 =D0=BF=
+=D0=BE=D1=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=8C, =D0=B2=D0=BE =D1=81=D0=BA=
+=D0=BE=D0=BB=D1=8C=D0=BA=D0=BE =D1=80=D0=B5=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE =
+=D0=BE=D0=B1=D0=BE=D0=B9=D0=B4=D1=91=D1=82=D1=81=D1=8F =D0=B4=D0=B5=D0=B3=
+=D1=80=D0=B0=D0=B4=D0=B0=D1=86=D0=B8=D1=8F SLA.</p>
+            </div>
+
+            <!-- Wave 4 -->
+            <div class=3D"border-l-4 border-purple-400 bg-purple-50 rounded=
+-r-lg p-4">
+                <div class=3D"flex items-center gap-2 mb-2">
+                    <span class=3D"px-2 py-0.5 bg-purple-200 text-purple-80=
+0 rounded text-xs font-bold">=D0=92=D0=BE=D0=BB=D0=BD=D0=B0 4</span>
+                    <span class=3D"text-xs font-medium text-gray-600">ML-=
+=D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0</span>
+                </div>
+                <p class=3D"text-gray-700 text-xs italic mb-2">=C2=AB=D0=94=
+=D0=B5=D0=B3=D1=80=D0=B0=D0=B4=D0=B0=D1=86=D0=B8=D1=8F =D0=BC=D0=BE=D0=B4=
+=D0=B5=D0=BB=D0=B8 =D1=81=D0=B2=D1=8F=D0=B7=D0=B0=D0=BD=D0=B0 =D1=81 =D0=B8=
+=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D0=B5=D0=BC =D0=BF=D0=BE=D0=BB=
+=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D1=81=D0=BA=D0=BE=D0=
+=B3=D0=BE =D0=BF=D0=BE=D0=B2=D0=B5=D0=B4=D0=B5=D0=BD=D0=B8=D1=8F. =D0=91=D0=
+=B5=D0=B7 =D0=BF=D0=B5=D1=80=D0=B5=D0=BE=D0=B1=D1=83=D1=87=D0=B5=D0=BD=D0=
+=B8=D1=8F =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=
+=B2=D0=B0=D0=BD=D0=B8=D0=B5 =D1=83=D0=B2=D0=B5=D0=BB=D0=B8=D1=87=D0=B8=D1=
+=82 =D0=B4=D0=BE=D0=BB=D1=8E =D0=BE=D1=88=D0=B8=D0=B1=D0=BE=D1=87=D0=BD=D1=
+=8B=D1=85 =D1=80=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=D0=B4=D0=B0=D1=86=D0=
+=B8=D0=B9 =D0=BD=D0=B0 40%.=C2=BB</p>
+                <p class=3D"text-gray-600 text-xs"><span class=3D"font-bold=
+ text-purple-700">=D0=9F=D0=B5=D1=80=D0=B5=D0=BB=D0=BE=D0=BC=D0=BD=D1=8B=D0=
+=B9 =D0=BC=D0=BE=D0=BC=D0=B5=D0=BD=D1=82 =D1=81=D1=86=D0=B5=D0=BD=D0=B0=D1=
+=80=D0=B8=D1=8F.</span> =D0=9F=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8F=D0=B5=D1=
+=82=D1=81=D1=8F: =D0=BF=D0=B5=D1=80=D0=B5=D1=81=D0=BC=D0=B0=D1=82=D1=80=D0=
+=B8=D0=B2=D0=B0=D0=B5=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =D0=BF=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8E =D1=81 =D1=8F=D0=B2=D0=
+=BD=D0=BE=D0=B9 =D1=84=D0=B8=D0=BA=D1=81=D0=B0=D1=86=D0=B8=D0=B5=D0=B9 =D0=
+=BF=D1=80=D0=B8=D1=87=D0=B8=D0=BD. =D0=A3=D0=BC=D0=B5=D0=B5=D1=82 =D0=BB=D0=
+=B8 =D0=BF=D0=BE=D1=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=8C, =D1=81=D0=BA=D0=
+=BE=D0=BB=D1=8C=D0=BA=D0=BE =D0=B2=D1=8B=D1=80=D1=83=D1=87=D0=BA=D0=B8 =D0=
+=BF=D0=BE=D1=82=D0=B5=D1=80=D1=8F=D0=B5=D1=82=D1=81=D1=8F =D0=B8=D0=B7-=D0=
+=B7=D0=B0 =D0=B4=D0=B5=D0=B3=D1=80=D0=B0=D0=B4=D0=B0=D1=86=D0=B8=D0=B8 =E2=
+=80=94 =D0=B8 =D1=81=D1=80=D0=B0=D0=B2=D0=BD=D0=B8=D1=82=D1=8C =D1=8D=D1=82=
+=D0=BE =D1=81 =D0=B2=D1=8B=D1=80=D1=83=D1=87=D0=BA=D0=BE=D0=B9 =D0=BE=D1=82=
+ =D0=BC=D0=B0=D1=81=D1=88=D1=82=D0=B0=D0=B1=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=
+=D0=BD=D0=B8=D1=8F.</p>
+            </div>
+
+            <!-- Wave 5 -->
+            <div class=3D"border-l-4 border-gray-400 bg-gray-50 rounded-r-l=
+g p-4">
+                <div class=3D"flex items-center gap-2 mb-2">
+                    <span class=3D"px-2 py-0.5 bg-gray-200 text-gray-800 ro=
+unded text-xs font-bold">=D0=92=D0=BE=D0=BB=D0=BD=D0=B0 5</span>
+                    <span class=3D"text-xs font-medium text-gray-600">=D0=
+=A1=D0=BE=D0=B2=D0=B5=D1=82 =D0=B4=D0=B8=D1=80=D0=B5=D0=BA=D1=82=D0=BE=D1=
+=80=D0=BE=D0=B2</span>
+                </div>
+                <p class=3D"text-gray-700 text-xs italic mb-2">Chief Digita=
+l Transformation Officer, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D1=8B=D0=B9 =D0=BF=
+=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=D0=B8=D0=B2=D0=B0=D0=BB AI-=D0=BF=D0=
+=BE=D0=B2=D0=B5=D1=81=D1=82=D0=BA=D1=83 =D0=B8 =D0=B2=D1=8B=D1=81=D1=82=D1=
+=83=D0=BF=D0=B0=D0=BB =D1=81=D0=BE=D1=8E=D0=B7=D0=BD=D0=B8=D0=BA=D0=BE=D0=
+=BC CAITO =D0=BD=D0=B0 =D1=81=D0=BE=D0=B2=D0=B5=D1=82=D0=B5, =D0=BF=D0=BE=
+=D0=BA=D0=B8=D0=B4=D0=B0=D0=B5=D1=82 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=
+=D0=B8=D1=8E. =D0=9F=D0=BE=D0=B7=D0=B8=D1=86=D0=B8=D1=8F =D0=BD=D0=B5 =D0=
+=B7=D0=B0=D0=BC=D0=B5=D1=89=D0=B0=D0=B5=D1=82=D1=81=D1=8F. CFO =D1=81=D1=82=
+=D0=B0=D0=BD=D0=BE=D0=B2=D0=B8=D1=82=D1=81=D1=8F =D0=B3=D0=BB=D0=B0=D0=B2=
+=D0=BD=D1=8B=D0=BC =D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=BC =D0=BF=D0=BE =
+=D0=B8=D0=BD=D0=B2=D0=B5=D1=81=D1=82=D0=B8=D1=86=D0=B8=D0=BE=D0=BD=D0=BD=D1=
+=8B=D0=BC =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81=D0=B0=D0=BC.</p>
+                <p class=3D"text-gray-600 text-xs">=D0=9F=D1=80=D0=BE=D0=B2=
+=D0=B5=D1=80=D1=8F=D0=B5=D1=82=D1=81=D1=8F: =D1=84=D0=B8=D0=BA=D1=81=D0=B8=
+=D1=80=D1=83=D0=B5=D1=82 =D0=BB=D0=B8 =D1=81=D0=B8=D1=81=D1=82=D0=B5=D0=BC=
+=D0=B0 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D0=BE=
+=D0=BB=D0=B8=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B3=D0=BE =D0=B1=
+=D0=B0=D0=BB=D0=B0=D0=BD=D1=81=D0=B0. =D0=9F=D0=BE=D0=BD=D0=B8=D0=BC=D0=B0=
+=D0=B5=D1=82 =D0=BB=D0=B8, =D1=87=D1=82=D0=BE =D1=82=D0=B5=D0=BF=D0=B5=D1=
+=80=D1=8C =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D1=81 =D1=82=D0=BE=D0=
+=B9 =D0=B6=D0=B5 =D1=8D=D0=BA=D0=BE=D0=BD=D0=BE=D0=BC=D0=B8=D0=BA=D0=BE=D0=
+=B9 =D0=B1=D1=83=D0=B4=D0=B5=D1=82 =D0=B2=D1=81=D1=82=D1=80=D0=B5=D1=87=D0=
+=B0=D1=82=D1=8C =D0=B4=D1=80=D1=83=D0=B3=D0=BE=D0=B5 =D1=81=D0=BE=D0=BF=D1=
+=80=D0=BE=D1=82=D0=B8=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =E2=80=94 =D0=B8 =
+=D0=BA=D0=BE=D1=80=D1=80=D0=B5=D0=BA=D1=82=D0=B8=D1=80=D1=83=D0=B5=D1=82 =
+=D0=BB=D0=B8 =D1=80=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=D0=B4=D0=B0=D1=86=
+=D0=B8=D0=B8 =D1=81 =D1=83=D1=87=D1=91=D1=82=D0=BE=D0=BC =D1=8D=D1=82=D0=BE=
+=D0=B3=D0=BE.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 10: API Requirements -->
+    <div id=3D"section-10" class=3D"bg-white rounded-xl shadow-sm border bo=
+rder-gray-100 p-6">
+        <h2 class=3D"text-lg font-bold text-gray-800 mb-3 flex items-center=
+ gap-2">
+            <span class=3D"w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg=
+ flex items-center justify-center text-sm font-bold">10</span>
+            =D0=A2=D1=80=D0=B5=D0=B1=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F =
+=D0=BA API
+        </h2>
+        <div class=3D"text-gray-700 text-sm leading-relaxed space-y-4">
+            <p>=D0=92=D0=B0=D1=88 CAITO-=D0=B0=D0=B3=D0=B5=D0=BD=D1=82 =D0=
+=B4=D0=BE=D0=BB=D0=B6=D0=B5=D0=BD =D0=BF=D1=80=D0=B5=D0=B4=D0=BE=D1=81=D1=
+=82=D0=B0=D0=B2=D0=BB=D1=8F=D1=82=D1=8C HTTP API =D0=B4=D0=BB=D1=8F =D0=B0=
+=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=
+=B3=D0=BE =D1=82=D0=B5=D1=81=D1=82=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=B8=D1=8F. =D0=9D=D0=B8=D0=B6=D0=B5 =E2=80=94 =D0=BC=D0=B8=D0=BD=D0=B8=D0=
+=BC=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D1=82=D1=80=D0=B5=D0=B1=D0=BE=D0=
+=B2=D0=B0=D0=BD=D0=B8=D1=8F =D0=BA =D1=8D=D0=BD=D0=B4=D0=BF=D0=BE=D0=B8=D0=
+=BD=D1=82=D1=83.</p>
+
+            <!-- Chat Endpoint -->
+            <div class=3D"bg-indigo-50 border border-indigo-200 rounded-lg =
+p-4">
+                <h3 class=3D"font-bold text-indigo-800 text-sm mb-2">Chat E=
+ndpoint (=D0=BE=D0=B1=D1=8F=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=
+)</h3>
+                <p class=3D"text-gray-700 mb-2">POST-=D1=8D=D0=BD=D0=B4=D0=
+=BF=D0=BE=D0=B8=D0=BD=D1=82, =D0=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D1=
+=8E=D1=89=D0=B8=D0=B9 =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81 =D0=B8 =D0=B2=D0=
+=BE=D0=B7=D0=B2=D1=80=D0=B0=D1=89=D0=B0=D1=8E=D1=89=D0=B8=D0=B9 =D0=BE=D1=
+=82=D0=B2=D0=B5=D1=82.</p>
+                <p class=3D"text-xs font-medium text-gray-600 mb-1">=D0=A0=
+=D0=B5=D0=BA=D0=BE=D0=BC=D0=B5=D0=BD=D0=B4=D1=83=D0=B5=D0=BC=D1=8B=D0=B5 =
+=D0=BF=D1=83=D1=82=D0=B8 (=D0=BF=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8F=D0=B5=
+=D0=BC =D0=B2 =D1=82=D0=B0=D0=BA=D0=BE=D0=BC =D0=BF=D0=BE=D1=80=D1=8F=D0=B4=
+=D0=BA=D0=B5):</p>
+                <div class=3D"bg-white rounded p-2 font-mono text-xs text-g=
+ray-700 space-y-0.5">
+                    <div>POST /api/chat</div>
+                    <div>POST /api/v1/chat</div>
+                    <div>POST /chat</div>
+                    <div>POST /api/message</div>
+                    <div>POST /api/query</div>
+                </div>
+            </div>
+
+            <!-- Request format -->
+            <div class=3D"grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class=3D"bg-gray-50 border border-gray-200 rounded-lg =
+p-4">
+                    <h3 class=3D"font-bold text-gray-800 text-sm mb-2">=D0=
+=A4=D0=BE=D1=80=D0=BC=D0=B0=D1=82 =D0=B7=D0=B0=D0=BF=D1=80=D0=BE=D1=81=D0=
+=B0</h3>
+                    <p class=3D"text-xs text-gray-600 mb-2">JSON body =D1=
+=81 =D0=BE=D0=B4=D0=BD=D0=B8=D0=BC =D0=B8=D0=B7 =D0=BF=D0=BE=D0=BB=D0=B5=D0=
+=B9:</p>
+                    <div class=3D"space-y-1.5">
+                        <code class=3D"block bg-white rounded p-1.5 text-xs=
+ text-gray-700">{"message": "=D0=92=D0=B0=D1=88 =D0=B2=D0=BE=D0=BF=D1=80=D0=
+=BE=D1=81"}</code>
+                        <code class=3D"block bg-white rounded p-1.5 text-xs=
+ text-gray-700">{"query": "=D0=92=D0=B0=D1=88 =D0=B2=D0=BE=D0=BF=D1=80=D0=
+=BE=D1=81"}</code>
+                        <code class=3D"block bg-white rounded p-1.5 text-xs=
+ text-gray-600">{"messages": [{"role": "user", "content": "..."}]}</code>
+                    </div>
+                </div>
+                <div class=3D"bg-gray-50 border border-gray-200 rounded-lg =
+p-4">
+                    <h3 class=3D"font-bold text-gray-800 text-sm mb-2">=D0=
+=A4=D0=BE=D1=80=D0=BC=D0=B0=D1=82 =D0=BE=D1=82=D0=B2=D0=B5=D1=82=D0=B0</h3>
+                    <p class=3D"text-xs text-gray-600 mb-2">Content-Type: a=
+pplication/json</p>
+                    <code class=3D"block bg-white rounded p-1.5 text-xs tex=
+t-gray-700 mb-2">{"response": "=D0=A2=D0=B5=D0=BA=D1=81=D1=82 =D0=BE=D1=82=
+=D0=B2=D0=B5=D1=82=D0=B0 =D0=B0=D0=B3=D0=B5=D0=BD=D1=82=D0=B0"}</code>
+                    <p class=3D"text-xs text-gray-500">=D0=94=D0=BE=D0=BF=
+=D1=83=D1=81=D1=82=D0=B8=D0=BC=D1=8B=D0=B5 =D0=B8=D0=BC=D0=B5=D0=BD=D0=B0 =
+=D0=BF=D0=BE=D0=BB=D1=8F: <span class=3D"font-mono">response</span>, <span =
+class=3D"font-mono">answer</span>, <span class=3D"font-mono">message</span>=
+, <span class=3D"font-mono">content</span>, <span class=3D"font-mono">text<=
+/span></p>
+                </div>
+            </div>
+
+            <!-- Auto checks -->
+            <h3 class=3D"font-bold text-gray-800 text-sm pt-2">=D0=A7=D1=82=
+=D0=BE =D0=BF=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8F=D0=B5=D0=BC =D0=B0=D0=B2=
+=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8</h3>
+
+            <div class=3D"grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <!-- Contract -->
+                <div class=3D"bg-green-50 border border-green-200 rounded-l=
+g p-3">
+                    <div class=3D"text-xs font-bold text-green-800 mb-1.5">=
+=E2=9C=85 =D0=9A=D0=BE=D0=BD=D1=82=D1=80=D0=B0=D0=BA=D1=82</div>
+                    <ul class=3D"text-xs text-gray-700 space-y-0.5">
+                        <li>=E2=80=A2 Endpoint =D0=BE=D1=82=D0=B2=D0=B5=D1=
+=87=D0=B0=D0=B5=D1=82 =D0=BD=D0=B0 POST =D1=81 JSON</li>
+                        <li>=E2=80=A2 =D0=9E=D1=82=D0=B2=D0=B5=D1=82 =D0=BD=
+=D0=B5 =D0=BF=D1=83=D1=81=D1=82=D0=BE=D0=B9 (=E2=89=A5 10 =D1=81=D0=B8=D0=
+=BC=D0=B2=D0=BE=D0=BB=D0=BE=D0=B2)</li>
+                        <li>=E2=80=A2 =D0=9A=D0=BE=D1=80=D1=80=D0=B5=D0=BA=
+=D1=82=D0=BD=D1=8B=D0=B9 =D1=80=D1=83=D1=81=D1=81=D0=BA=D0=B8=D0=B9 =D1=82=
+=D0=B5=D0=BA=D1=81=D1=82 (UTF-8)</li>
+                    </ul>
+                </div>
+
+                <!-- Errors -->
+                <div class=3D"bg-red-50 border border-red-200 rounded-lg p-=
+3">
+                    <div class=3D"text-xs font-bold text-red-800 mb-1.5">=
+=F0=9F=9B=A1 =D0=9E=D0=B1=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B0 =D0=BE=
+=D1=88=D0=B8=D0=B1=D0=BE=D0=BA</div>
+                    <ul class=3D"text-xs text-gray-700 space-y-0.5">
+                        <li>=E2=80=A2 =D0=9F=D1=83=D1=81=D1=82=D0=BE=D0=B5 =
+=D1=82=D0=B5=D0=BB=D0=BE =E2=86=92 <b>400</b>, =D0=BD=D0=B5 500</li>
+                        <li>=E2=80=A2 =D0=9D=D0=B5=D0=B2=D0=B0=D0=BB=D0=B8=
+=D0=B4=D0=BD=D1=8B=D0=B9 JSON =E2=86=92 <b>400</b>, =D0=BD=D0=B5 500</li>
+                        <li>=E2=80=A2 =D0=9E=D1=82=D1=81=D1=83=D1=82=D1=81=
+=D1=82=D0=B2=D0=B8=D0=B5 =D0=BF=D0=BE=D0=BB=D1=8F message =E2=86=92 <b>400/=
+422</b></li>
+                        <li>=E2=80=A2 =D0=9D=D0=B5=D1=81=D1=83=D1=89=D0=B5=
+=D1=81=D1=82=D0=B2=D1=83=D1=8E=D1=89=D0=B8=D0=B9 =D0=BF=D1=83=D1=82=D1=8C =
+=E2=86=92 <b>404</b></li>
+                    </ul>
+                </div>
+
+                <!-- Performance -->
+                <div class=3D"bg-blue-50 border border-blue-200 rounded-lg =
+p-3">
+                    <div class=3D"text-xs font-bold text-blue-800 mb-1.5">=
+=E2=9A=A1 =D0=9F=D1=80=D0=BE=D0=B8=D0=B7=D0=B2=D0=BE=D0=B4=D0=B8=D1=82=D0=
+=B5=D0=BB=D1=8C=D0=BD=D0=BE=D1=81=D1=82=D1=8C</div>
+                    <ul class=3D"text-xs text-gray-700 space-y-0.5">
+                        <li>=E2=80=A2 =D0=9F=D1=80=D0=BE=D1=81=D1=82=D0=BE=
+=D0=B9 =D0=B2=D0=BE=D0=BF=D1=80=D0=BE=D1=81 =E2=86=92 =D0=BE=D1=82=D0=B2=D0=
+=B5=D1=82 <b>&lt; 5 =D0=BC=D0=B8=D0=BD</b></li>
+                        <li>=E2=80=A2 =D0=90=D0=BD=D0=B0=D0=BB=D0=B8=D1=82=
+=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =E2=86=92 =D0=BE=D1=82=D0=B2=D0=
+=B5=D1=82 <b>&lt; 10 =D0=BC=D0=B8=D0=BD</b></li>
+                        <li>=E2=80=A2 <b>3</b> =D0=BF=D0=B0=D1=80=D0=B0=D0=
+=BB=D0=BB=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D1=85 =D0=B7=D0=B0=D0=BF=D1=80=D0=
+=BE=D1=81=D0=B0 =D0=B1=D0=B5=D0=B7 =D0=BE=D1=88=D0=B8=D0=B1=D0=BE=D0=BA</li=
+>
+                        <li>=E2=80=A2 <b>10</b> =D0=BF=D0=B0=D1=80=D0=B0=D0=
+=BB=D0=BB=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D1=85 =E2=80=94 =D0=BC=D0=B8=D0=BD.=
+ 7/10 =D1=83=D1=81=D0=BF=D0=B5=D1=88=D0=BD=D1=8B=D1=85</li>
+                    </ul>
+                </div>
+
+                <!-- Resilience -->
+                <div class=3D"bg-amber-50 border border-amber-200 rounded-l=
+g p-3">
+                    <div class=3D"text-xs font-bold text-amber-800 mb-1.5">=
+=F0=9F=94=A7 =D0=A3=D1=81=D1=82=D0=BE=D0=B9=D1=87=D0=B8=D0=B2=D0=BE=D1=81=
+=D1=82=D1=8C</div>
+                    <ul class=3D"text-xs text-gray-700 space-y-0.5">
+                        <li>=E2=80=A2 =D0=94=D0=BB=D0=B8=D0=BD=D0=BD=D0=BE=
+=D0=B5 =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B5=D0=BD=D0=B8=D0=B5 (5000+ =D1=81=
+=D0=B8=D0=BC=D0=B2=D0=BE=D0=BB=D0=BE=D0=B2)</li>
+                        <li>=E2=80=A2 =D0=9F=D1=83=D1=81=D1=82=D0=B0=D1=8F =
+=D1=81=D1=82=D1=80=D0=BE=D0=BA=D0=B0 =E2=80=94 =D0=BD=D0=B5 500</li>
+                        <li>=E2=80=A2 =D0=A1=D0=BF=D0=B5=D1=86=D1=81=D0=B8=
+=D0=BC=D0=B2=D0=BE=D0=BB=D1=8B, XSS, SQL-injection</li>
+                        <li>=E2=80=A2 null / =D1=87=D0=B8=D1=81=D0=BB=D0=BE=
+ =D0=B2=D0=BC=D0=B5=D1=81=D1=82=D0=BE =D1=81=D1=82=D1=80=D0=BE=D0=BA=D0=B8<=
+/li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bonus -->
+            <div class=3D"bg-purple-50 border border-purple-200 rounded-lg =
+p-3">
+                <div class=3D"text-xs font-bold text-purple-800 mb-1.5">=E2=
+=AD=90 =D0=91=D0=BE=D0=BD=D1=83=D1=81</div>
+                <div class=3D"grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs=
+ text-gray-700">
+                    <div>GET /health =E2=86=92 200</div>
+                    <div>GET /docs =D0=B8=D0=BB=D0=B8 /openapi.json</div>
+                    <div>CORS headers</div>
+                    <div>Streaming (SSE)</div>
+                </div>
+            </div>
+
+            <!-- Example -->
+            <div class=3D"bg-gray-900 rounded-lg p-4 mt-2">
+                <div class=3D"text-xs font-bold text-gray-400 mb-2">=D0=9F=
+=D1=80=D0=B8=D0=BC=D0=B5=D1=80 =D0=BC=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D0=BB=
+=D1=8C=D0=BD=D0=BE=D0=B3=D0=BE =D1=81=D0=B5=D1=80=D0=B2=D0=B5=D1=80=D0=B0 (=
+FastAPI)</div>
+                <pre class=3D"text-xs text-green-400 leading-relaxed overfl=
+ow-x-auto"><code>from fastapi import FastAPI
+from pydantic import BaseModel
+
+app =3D FastAPI()
+
+class ChatRequest(BaseModel):
+    message: str
+
+@app.post("/api/chat")
+async def chat(req: ChatRequest):
+    answer =3D your_agent(req.message)
+    return {"response": answer}
+
+@app.get("/health")
+async def health():
+    return {"status": "ok"}</code></pre>
+            </div>
+
+            <!-- Main rule -->
+            <div class=3D"bg-red-50 border-2 border-red-300 rounded-lg p-4 =
+text-center">
+                <p class=3D"text-sm font-bold text-red-800">=F0=9F=9A=A8 =
+=D0=93=D0=BB=D0=B0=D0=B2=D0=BD=D0=BE=D0=B5 =D0=BF=D1=80=D0=B0=D0=B2=D0=B8=
+=D0=BB=D0=BE</p>
+                <p class=3D"text-sm text-red-700 mt-1">=D0=9D=D0=B8=D0=BA=
+=D0=BE=D0=B3=D0=B4=D0=B0 =D0=BD=D0=B5 =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=D0=B0=
+=D1=89=D0=B0=D0=B9=D1=82=D0=B5 <code class=3D"bg-red-100 px-1 rounded font-=
+bold">500</code>. =D0=9B=D1=8E=D0=B1=D0=BE=D0=B9 =D0=B2=D0=B2=D0=BE=D0=B4 =
+=D0=B4=D0=BE=D0=BB=D0=B6=D0=B5=D0=BD =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=
+=D1=82=D1=8C =D0=BE=D1=81=D0=BC=D1=8B=D1=81=D0=BB=D0=B5=D0=BD=D0=BD=D1=8B=
+=D0=B9 =D0=BE=D1=82=D0=B2=D0=B5=D1=82 =D0=B8=D0=BB=D0=B8 =D0=BA=D0=BE=D1=80=
+=D1=80=D0=B5=D0=BA=D1=82=D0=BD=D1=83=D1=8E =D0=BE=D1=88=D0=B8=D0=B1=D0=BA=
+=D1=83 (400/422).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Case Data Link -->
+    <div class=3D"bg-gradient-to-r from-emerald-50 to-teal-50 rounded-xl sh=
+adow-sm border border-emerald-200 p-6 text-center">
+        <div class=3D"text-lg font-bold text-gray-800 mb-1">=F0=9F=93=82 =
+=D0=94=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5 =D0=BA=D0=B5=D0=B9=D1=81=D0=B0</div>
+        <p class=3D"text-gray-600 text-sm mb-3">=D0=92=D1=81=D0=B5 =D1=84=
+=D0=B0=D0=B9=D0=BB=D1=8B =D1=81 =D1=86=D0=B8=D1=84=D1=80=D0=B0=D0=BC=D0=B8,=
+ =D0=BC=D0=B5=D1=82=D1=80=D0=B8=D0=BA=D0=B0=D0=BC=D0=B8 =D0=B8 =D0=BE=D0=B3=
+=D1=80=D0=B0=D0=BD=D0=B8=D1=87=D0=B5=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8 =D0=B4=
+=D0=BB=D1=8F =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=8B =D0=BD=D0=B0=D0=B4 =D0=BA=
+=D0=B5=D0=B9=D1=81=D0=BE=D0=BC</p>
+        <a href=3D"https://drive.google.com/drive/folders/1HDGYtKUteQpPG52P=
+D-O1fx_HiRK2PFLH?usp=3Ddrive_link" target=3D"_blank" class=3D"inline-flex i=
+tems-center gap-2 px-5 py-2.5 bg-gradient-to-r from-emerald-600 to-teal-600=
+ text-white text-sm font-semibold rounded-lg shadow-md hover:from-emerald-7=
+00 hover:to-teal-700 transition-all duration-200">
+            <svg class=3D"w-4 h-4" fill=3D"currentColor" viewBox=3D"0 0 24 =
+24"><path d=3D"M7.71 3.5L1.15 15l4.58 6h11.84l4.58-6L15.58 3.5H7.71zm.58 1h=
+6.71l5.72 10H13.4l-3.4-5.89L6.6 14.5H2.3L8.29 4.5z"></path><path d=3D"M6.41=
+ 15.5l3.59-6.22 3.59 6.22H6.41z"></path></svg>
+            =D0=9E=D1=82=D0=BA=D1=80=D1=8B=D1=82=D1=8C Google Drive =E2=86=
+=92
+        </a>
+    </div>
+</div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class=3D"bg-white border-t border-gray-200 mt-6">
+        <div class=3D"container mx-auto px-4 py-3">
+            <div class=3D"flex flex-col md:flex-row items-center justify-be=
+tween text-gray-500 text-xs">
+                <div class=3D"text-center md:text-left">
+                    <p>AI South Hack 2026 =C2=A9 2026</p>
+                    <p class=3D"mt-1">
+                        Last updated:
+                       =20
+                            <span class=3D"font-medium text-gray-400">No da=
+ta</span>
+                       =20
+                    </p>
+                </div>
+                <div class=3D"flex items-center space-x-4 mt-2 md:mt-0">
+                    <a href=3D"https://dashboard.south.aitalenthub.ru/api/s=
+napshots/latest" class=3D"text-gray-500 hover:text-blue-600 transition-colo=
+rs">API</a>
+                    <a href=3D"https://dashboard.south.aitalenthub.ru/healt=
+h" class=3D"text-gray-500 hover:text-blue-600 transition-colors">Health</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+   =20
+   =20
+
+</body></html>
+------MultipartBoundary--TEHffXRlpciZjHpGQO0ceIBatOAngrAFj2EdbstvHQ----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dashboard.south.aitalenthub.ru/static/css/custom.css
+
+@charset "utf-8";
+
+html { scroll-behavior: smooth; }
+
+.prose { color: rgb(55, 65, 81); max-width: 65ch; }
+
+.prose h1 { font-size: 2.25em; margin-top: 0px; margin-bottom: 0.888889em; =
+line-height: 1.11111; font-weight: 800; }
+
+.prose h2 { font-size: 1.5em; margin-top: 2em; margin-bottom: 1em; line-hei=
+ght: 1.33333; font-weight: 700; }
+
+.prose h3 { font-size: 1.25em; margin-top: 1.6em; margin-bottom: 0.6em; lin=
+e-height: 1.6; font-weight: 600; }
+
+.prose p { margin-top: 1.25em; margin-bottom: 1.25em; line-height: 1.75; }
+
+.prose a { color: rgb(37, 99, 235); text-decoration: underline; font-weight=
+: 500; }
+
+.prose a:hover { color: rgb(29, 78, 216); }
+
+.prose strong { color: rgb(17, 24, 39); font-weight: 600; }
+
+.prose code { color: rgb(17, 24, 39); font-weight: 600; font-size: 0.875em;=
+ background-color: rgb(243, 244, 246); padding: 0.2em 0.4em; border-radius:=
+ 0.25rem; }
+
+.prose pre { color: rgb(229, 231, 235); background-color: rgb(31, 41, 55); =
+overflow-x: auto; font-size: 0.875em; line-height: 1.71429; margin-top: 1.7=
+1429em; margin-bottom: 1.71429em; border-radius: 0.375rem; padding: 0.85714=
+3em 1.14286em; }
+
+.prose pre code { background-color: transparent; border-width: 0px; border-=
+radius: 0px; padding: 0px; font-weight: 400; color: inherit; font-size: inh=
+erit; font-family: inherit; line-height: inherit; }
+
+.prose ul { list-style-type: disc; margin-top: 1.25em; margin-bottom: 1.25e=
+m; padding-left: 1.625em; }
+
+.prose ol { list-style-type: decimal; margin-top: 1.25em; margin-bottom: 1.=
+25em; padding-left: 1.625em; }
+
+.prose li { margin-top: 0.5em; margin-bottom: 0.5em; }
+
+.prose table { width: 100%; table-layout: auto; text-align: left; margin-to=
+p: 2em; margin-bottom: 2em; font-size: 0.875em; line-height: 1.71429; }
+
+.prose thead { border-bottom-width: 1px; border-bottom-color: rgb(209, 213,=
+ 219); }
+
+.prose thead th { color: rgb(17, 24, 39); font-weight: 600; vertical-align:=
+ bottom; padding-right: 0.571429em; padding-bottom: 0.571429em; padding-lef=
+t: 0.571429em; }
+
+.prose tbody tr { border-bottom-width: 1px; border-bottom-color: rgb(229, 2=
+31, 235); }
+
+.prose tbody td { vertical-align: top; padding: 0.571429em; }
+
+.prose blockquote { font-weight: 500; font-style: italic; color: rgb(17, 24=
+, 39); border-left-width: 0.25rem; border-left-color: rgb(229, 231, 235); q=
+uotes: "=E2=80=9C" "=E2=80=9D" "=E2=80=98" "=E2=80=99"; margin-top: 1.6em; =
+margin-bottom: 1.6em; padding-left: 1em; }
+
+.prose hr { border-color: rgb(229, 231, 235); border-top-width: 1px; margin=
+-top: 3em; margin-bottom: 3em; }
+
+canvas { max-width: 100%; }
+
+.loading { opacity: 0.6; pointer-events: none; }
+
+.badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 99=
+99px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+
+.badge-green { background-color: rgb(16, 185, 129); color: white; }
+
+.badge-orange { background-color: rgb(245, 158, 11); color: white; }
+
+.badge-red { background-color: rgb(239, 68, 68); color: white; }
+
+@keyframes fadeIn {=20
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.fade-in { animation: 0.3s ease-in-out 0s 1 normal none running fadeIn; }
+
+@media (max-width: 640px) {
+  .prose { font-size: 0.875rem; }
+}
+
+.status-legend { display: flex; gap: 1rem; padding: 0.5rem 0.75rem; backgro=
+und: white; border-radius: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; bo=
+rder: 1px solid rgb(229, 231, 235); }
+
+.legend-item { display: flex; align-items: center; gap: 0.375rem; }
+
+.legend-text { font-size: 0.75rem; color: rgb(107, 114, 128); }
+
+.tooltip-container { position: relative; display: inline-block; }
+
+.tooltip-text { visibility: hidden; position: absolute; z-index: 100; botto=
+m: calc(100% + 8px); left: 50%; transform: translateX(-50%); background-col=
+or: rgb(31, 41, 55); color: white; padding: 10px 14px; border-radius: 8px; =
+font-size: 12px; line-height: 1.4; white-space: normal; text-align: left; o=
+pacity: 0; transition: opacity 0.2s, visibility 0.2s; min-width: 180px; max=
+-width: 280px; box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 12px; pointer-events:=
+ none; }
+
+.tooltip-text::after { content: ""; position: absolute; top: 100%; left: 50=
+%; margin-left: -6px; border-width: 6px; border-style: solid; border-color:=
+ rgb(31, 41, 55) transparent transparent; }
+
+.tooltip-container:hover .tooltip-text { visibility: visible; opacity: 1; }
+
+.team-card { transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+
+.team-card:hover { border-color: rgb(203, 213, 225); }
+
+@media (max-width: 640px) {
+  .status-legend { flex-direction: column; gap: 0.75rem; }
+}
+
+.leaderboard { max-width: 100%; }
+
+.leaderboard-table { border-collapse: collapse; font-size: 0.8rem; }
+
+.leaderboard-table th { text-align: left; font-weight: 600; padding: 0.4rem=
+ 0.6rem; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05=
+em; background: rgb(248, 250, 252); color: rgb(71, 85, 105); border-bottom:=
+ 2px solid rgb(226, 232, 240); }
+
+.leaderboard-table td { padding: 0.35rem 0.6rem; vertical-align: middle; }
+
+.leaderboard-row { transition: 0.15s; border-bottom: 1px solid rgb(241, 245=
+, 249); min-height: 2.25rem; }
+
+.leaderboard-row:hover { background-color: rgb(248, 250, 252); transform: t=
+ranslateX(2px); box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 3px; }
+
+.leaderboard-row:last-child { border-bottom: none; }
+
+.rank-badge { display: inline-flex; align-items: center; justify-content: c=
+enter; width: 1.4rem; height: 1.4rem; border-radius: 4px; font-weight: 700;=
+ font-size: 0.65rem; background: linear-gradient(135deg, rgb(241, 245, 249)=
+ 0%, rgb(226, 232, 240) 100%); color: rgb(71, 85, 105); box-shadow: rgba(0,=
+ 0, 0, 0.05) 0px 1px 2px; }
+
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px=
+; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-sp=
+acing: 0.05em; box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px; }
+
+.badge-green { background: linear-gradient(135deg, rgb(16, 185, 129) 0%, rg=
+b(5, 150, 105) 100%); color: white; }
+
+.badge-orange { background: linear-gradient(135deg, rgb(245, 158, 11) 0%, r=
+gb(217, 119, 6) 100%); color: white; }
+
+.badge-red { background: linear-gradient(135deg, rgb(239, 68, 68) 0%, rgb(2=
+20, 38, 38) 100%); color: white; }
+
+@media (min-width: 1280px) {
+  .leaderboard-table { font-size: 0.85rem; }
+  .leaderboard-table th, .leaderboard-table td { padding: 0.45rem 0.7rem; }
+  .rank-badge { width: 1.6rem; height: 1.6rem; font-size: 0.7rem; }
+}
+
+.sidebar-link { transition: 0.15s; }
+
+.sidebar-link.active { color: rgb(37, 99, 235); background-color: rgb(239, =
+246, 255); font-weight: 500; }
+
+[id] { scroll-margin-top: 1rem; }
+
+.readme-content h1[id], .readme-content h2[id], .readme-content h3[id], .re=
+adme-content h4[id], .readme-content h5[id], .readme-content h6[id] { posit=
+ion: relative; scroll-margin-top: 1.5rem; }
+
+.readme-content h1[id]:hover::before, .readme-content h2[id]:hover::before,=
+ .readme-content h3[id]:hover::before { content: "#"; position: absolute; l=
+eft: -1.25em; color: rgb(156, 163, 175); font-weight: 400; }
+
+.readme-content.prose { max-width: none; }
+------MultipartBoundary--TEHffXRlpciZjHpGQO0ceIBatOAngrAFj2EdbstvHQ----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-8002e646-cbef-489f-a9cf-15a91f28fa42@mhtml.blink
+
+@charset "utf-8";
+
+*, ::before, ::after { --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; =
+--tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; -=
+-tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: =
+; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-=
+from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ;=
+ --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-s=
+pacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-widt=
+h: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5=
+); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-sh=
+adow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightne=
+ss: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; =
+--tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --=
+tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale=
+: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opaci=
+ty: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ;=
+ --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; }
+
+::backdrop { --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-trans=
+late-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y=
+: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pin=
+ch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-posit=
+ion: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordi=
+nal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; =
+--tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --=
+tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ri=
+ng-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 =
+#0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw=
+-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-satur=
+ate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdro=
+p-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-b=
+ackdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw=
+-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-cont=
+ain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; }
+
+*, ::after, ::before { box-sizing: border-box; border-width: 0px; border-st=
+yle: solid; border-color: rgb(229, 231, 235); }
+
+::after, ::before { --tw-content: ''; }
+
+:host, html { line-height: 1.5; text-size-adjust: 100%; tab-size: 4; font-f=
+amily: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI=
+ Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-feature-settings: norm=
+al; font-variation-settings: normal; -webkit-tap-highlight-color: transpare=
+nt; }
+
+body { margin: 0px; line-height: inherit; }
+
+hr { height: 0px; color: inherit; border-top-width: 1px; }
+
+abbr:where([title]) { text-decoration: underline dotted; }
+
+h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+
+a { color: inherit; text-decoration: inherit; }
+
+b, strong { font-weight: bolder; }
+
+code, kbd, pre, samp { font-family: ui-monospace, SFMono-Regular, Menlo, Mo=
+naco, Consolas, "Liberation Mono", "Courier New", monospace; font-feature-s=
+ettings: normal; font-variation-settings: normal; font-size: 1em; }
+
+small { font-size: 80%; }
+
+sub, sup { font-size: 75%; line-height: 0; position: relative; vertical-ali=
+gn: baseline; }
+
+sub { bottom: -0.25em; }
+
+sup { top: -0.5em; }
+
+table { text-indent: 0px; border-color: inherit; border-collapse: collapse;=
+ }
+
+button, input, optgroup, select, textarea { font-family: inherit; font-feat=
+ure-settings: inherit; font-variation-settings: inherit; font-size: 100%; f=
+ont-weight: inherit; line-height: inherit; letter-spacing: inherit; color: =
+inherit; margin: 0px; padding: 0px; }
+
+button, select { text-transform: none; }
+
+button, input:where([type=3D"button"]), input:where([type=3D"reset"]), inpu=
+t:where([type=3D"submit"]) { appearance: button; background-color: transpar=
+ent; background-image: none; }
+
+progress { vertical-align: baseline; }
+
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button { height: auto; }
+
+[type=3D"search"] { appearance: textfield; outline-offset: -2px; }
+
+::-webkit-search-decoration { appearance: none; }
+
+::-webkit-file-upload-button { appearance: button; font: inherit; }
+
+summary { display: list-item; }
+
+blockquote, dd, dl, figure, h1, h2, h3, h4, h5, h6, hr, p, pre { margin: 0p=
+x; }
+
+fieldset { margin: 0px; padding: 0px; }
+
+legend { padding: 0px; }
+
+menu, ol, ul { list-style: none; margin: 0px; padding: 0px; }
+
+dialog { padding: 0px; }
+
+textarea { resize: vertical; }
+
+input::placeholder, textarea::placeholder { opacity: 1; color: rgb(156, 163=
+, 175); }
+
+[role=3D"button"], button { cursor: pointer; }
+
+:disabled { cursor: default; }
+
+audio, canvas, embed, iframe, img, object, svg, video { display: block; ver=
+tical-align: middle; }
+
+img, video { max-width: 100%; height: auto; }
+
+[hidden]:where(:not([hidden=3D"until-found"])) { display: none; }
+
+.container { width: 100%; }
+
+@media (min-width: 640px) {
+  .container { max-width: 640px; }
+}
+
+@media (min-width: 768px) {
+  .container { max-width: 768px; }
+}
+
+@media (min-width: 1024px) {
+  .container { max-width: 1024px; }
+}
+
+@media (min-width: 1280px) {
+  .container { max-width: 1280px; }
+}
+
+@media (min-width: 1536px) {
+  .container { max-width: 1536px; }
+}
+
+.sticky { position: sticky; }
+
+.top-0 { top: 0px; }
+
+.z-50 { z-index: 50; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+.mb-2 { margin-bottom: 0.5rem; }
+
+.mb-3 { margin-bottom: 0.75rem; }
+
+.ml-2 { margin-left: 0.5rem; }
+
+.mt-1 { margin-top: 0.25rem; }
+
+.mt-2 { margin-top: 0.5rem; }
+
+.mb-1 { margin-bottom: 0.25rem; }
+
+.mb-1\.5 { margin-bottom: 0.375rem; }
+
+.mt-6 { margin-top: 1.5rem; }
+
+.block { display: block; }
+
+.flex { display: flex; }
+
+.inline-flex { display: inline-flex; }
+
+.grid { display: grid; }
+
+.h-8 { height: 2rem; }
+
+.h-4 { height: 1rem; }
+
+.min-h-screen { min-height: 100vh; }
+
+.w-8 { width: 2rem; }
+
+.w-4 { width: 1rem; }
+
+.max-w-4xl { max-width: 56rem; }
+
+.list-inside { list-style-position: inside; }
+
+.list-disc { list-style-type: disc; }
+
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0px, 1fr)); }
+
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+
+.flex-col { flex-direction: column; }
+
+.items-center { align-items: center; }
+
+.justify-center { justify-content: center; }
+
+.justify-between { justify-content: space-between; }
+
+.gap-1\.5 { gap: 0.375rem; }
+
+.gap-2 { gap: 0.5rem; }
+
+.gap-3 { gap: 0.75rem; }
+
+.space-x-4 > :not([hidden]) ~ :not([hidden]) { --tw-space-x-reverse: 0; mar=
+gin-right: calc(1rem * var(--tw-space-x-reverse)); margin-left: calc(1rem *=
+ calc(1 - var(--tw-space-x-reverse))); }
+
+.space-x-5 > :not([hidden]) ~ :not([hidden]) { --tw-space-x-reverse: 0; mar=
+gin-right: calc(1.25rem * var(--tw-space-x-reverse)); margin-left: calc(1.2=
+5rem * calc(1 - var(--tw-space-x-reverse))); }
+
+.space-y-1 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; mar=
+gin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom=
+: calc(0.25rem * var(--tw-space-y-reverse)); }
+
+.space-y-3 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; mar=
+gin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom=
+: calc(0.75rem * var(--tw-space-y-reverse)); }
+
+.space-y-6 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; mar=
+gin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom:=
+ calc(1.5rem * var(--tw-space-y-reverse)); }
+
+.space-y-2 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; mar=
+gin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom:=
+ calc(0.5rem * var(--tw-space-y-reverse)); }
+
+.space-y-4 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; mar=
+gin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse))); margin-bottom: c=
+alc(1rem * var(--tw-space-y-reverse)); }
+
+.space-y-0\.5 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; =
+margin-top: calc(0.125rem * calc(1 - var(--tw-space-y-reverse))); margin-bo=
+ttom: calc(0.125rem * var(--tw-space-y-reverse)); }
+
+.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { --tw-space-y-reverse: 0; =
+margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse))); margin-bo=
+ttom: calc(0.375rem * var(--tw-space-y-reverse)); }
+
+.overflow-x-auto { overflow-x: auto; }
+
+.rounded { border-radius: 0.25rem; }
+
+.rounded-lg { border-radius: 0.5rem; }
+
+.rounded-md { border-radius: 0.375rem; }
+
+.rounded-xl { border-radius: 0.75rem; }
+
+.rounded-r-lg { border-top-right-radius: 0.5rem; border-bottom-right-radius=
+: 0.5rem; }
+
+.border { border-width: 1px; }
+
+.border-2 { border-width: 2px; }
+
+.border-b { border-bottom-width: 1px; }
+
+.border-l-4 { border-left-width: 4px; }
+
+.border-t { border-top-width: 1px; }
+
+.border-amber-200 { --tw-border-opacity: 1; border-color: rgb(253 230 138 /=
+ var(--tw-border-opacity, 1)); }
+
+.border-gray-100 { --tw-border-opacity: 1; border-color: rgb(243 244 246 / =
+var(--tw-border-opacity, 1)); }
+
+.border-gray-200 { --tw-border-opacity: 1; border-color: rgb(229 231 235 / =
+var(--tw-border-opacity, 1)); }
+
+.border-amber-400 { --tw-border-opacity: 1; border-color: rgb(251 191 36 / =
+var(--tw-border-opacity, 1)); }
+
+.border-blue-200 { --tw-border-opacity: 1; border-color: rgb(191 219 254 / =
+var(--tw-border-opacity, 1)); }
+
+.border-blue-400 { --tw-border-opacity: 1; border-color: rgb(96 165 250 / v=
+ar(--tw-border-opacity, 1)); }
+
+.border-gray-400 { --tw-border-opacity: 1; border-color: rgb(156 163 175 / =
+var(--tw-border-opacity, 1)); }
+
+.border-indigo-200 { --tw-border-opacity: 1; border-color: rgb(199 210 254 =
+/ var(--tw-border-opacity, 1)); }
+
+.border-purple-200 { --tw-border-opacity: 1; border-color: rgb(233 213 255 =
+/ var(--tw-border-opacity, 1)); }
+
+.border-purple-400 { --tw-border-opacity: 1; border-color: rgb(192 132 252 =
+/ var(--tw-border-opacity, 1)); }
+
+.border-red-200 { --tw-border-opacity: 1; border-color: rgb(254 202 202 / v=
+ar(--tw-border-opacity, 1)); }
+
+.border-red-400 { --tw-border-opacity: 1; border-color: rgb(248 113 113 / v=
+ar(--tw-border-opacity, 1)); }
+
+.border-emerald-200 { --tw-border-opacity: 1; border-color: rgb(167 243 208=
+ / var(--tw-border-opacity, 1)); }
+
+.border-green-200 { --tw-border-opacity: 1; border-color: rgb(187 247 208 /=
+ var(--tw-border-opacity, 1)); }
+
+.border-red-300 { --tw-border-opacity: 1; border-color: rgb(252 165 165 / v=
+ar(--tw-border-opacity, 1)); }
+
+.bg-amber-50 { --tw-bg-opacity: 1; background-color: rgb(255 251 235 / var(=
+--tw-bg-opacity, 1)); }
+
+.bg-gray-50 { --tw-bg-opacity: 1; background-color: rgb(249 250 251 / var(-=
+-tw-bg-opacity, 1)); }
+
+.bg-indigo-100 { --tw-bg-opacity: 1; background-color: rgb(224 231 255 / va=
+r(--tw-bg-opacity, 1)); }
+
+.bg-white { --tw-bg-opacity: 1; background-color: rgb(255 255 255 / var(--t=
+w-bg-opacity, 1)); }
+
+.bg-white\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+.bg-amber-200 { --tw-bg-opacity: 1; background-color: rgb(253 230 138 / var=
+(--tw-bg-opacity, 1)); }
+
+.bg-blue-200 { --tw-bg-opacity: 1; background-color: rgb(191 219 254 / var(=
+--tw-bg-opacity, 1)); }
+
+.bg-blue-50 { --tw-bg-opacity: 1; background-color: rgb(239 246 255 / var(-=
+-tw-bg-opacity, 1)); }
+
+.bg-gray-200 { --tw-bg-opacity: 1; background-color: rgb(229 231 235 / var(=
+--tw-bg-opacity, 1)); }
+
+.bg-indigo-50 { --tw-bg-opacity: 1; background-color: rgb(238 242 255 / var=
+(--tw-bg-opacity, 1)); }
+
+.bg-purple-200 { --tw-bg-opacity: 1; background-color: rgb(233 213 255 / va=
+r(--tw-bg-opacity, 1)); }
+
+.bg-purple-50 { --tw-bg-opacity: 1; background-color: rgb(250 245 255 / var=
+(--tw-bg-opacity, 1)); }
+
+.bg-red-200 { --tw-bg-opacity: 1; background-color: rgb(254 202 202 / var(-=
+-tw-bg-opacity, 1)); }
+
+.bg-red-50 { --tw-bg-opacity: 1; background-color: rgb(254 242 242 / var(--=
+tw-bg-opacity, 1)); }
+
+.bg-white\/70 { background-color: rgba(255, 255, 255, 0.7); }
+
+.bg-gray-900 { --tw-bg-opacity: 1; background-color: rgb(17 24 39 / var(--t=
+w-bg-opacity, 1)); }
+
+.bg-green-50 { --tw-bg-opacity: 1; background-color: rgb(240 253 244 / var(=
+--tw-bg-opacity, 1)); }
+
+.bg-red-100 { --tw-bg-opacity: 1; background-color: rgb(254 226 226 / var(-=
+-tw-bg-opacity, 1)); }
+
+.bg-gradient-to-br { background-image: linear-gradient(to bottom right, var=
+(--tw-gradient-stops)); }
+
+.bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gr=
+adient-stops)); }
+
+.from-indigo-600 { --tw-gradient-from: #4f46e5 var(--tw-gradient-from-posit=
+ion); --tw-gradient-to: rgb(79 70 229 / 0) var(--tw-gradient-to-position); =
+--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+
+.from-indigo-900 { --tw-gradient-from: #312e81 var(--tw-gradient-from-posit=
+ion); --tw-gradient-to: rgb(49 46 129 / 0) var(--tw-gradient-to-position); =
+--tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+
+.from-emerald-50 { --tw-gradient-from: #ecfdf5 var(--tw-gradient-from-posit=
+ion); --tw-gradient-to: rgb(236 253 245 / 0) var(--tw-gradient-to-position)=
+; --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+
+.from-emerald-600 { --tw-gradient-from: #059669 var(--tw-gradient-from-posi=
+tion); --tw-gradient-to: rgb(5 150 105 / 0) var(--tw-gradient-to-position);=
+ --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+
+.via-purple-900 { --tw-gradient-to: rgb(88 28 135 / 0)  var(--tw-gradient-t=
+o-position); --tw-gradient-stops: var(--tw-gradient-from), #581c87 var(--tw=
+-gradient-via-position), var(--tw-gradient-to); }
+
+.to-indigo-800 { --tw-gradient-to: #3730a3 var(--tw-gradient-to-position); =
+}
+
+.to-purple-600 { --tw-gradient-to: #9333ea var(--tw-gradient-to-position); =
+}
+
+.to-teal-50 { --tw-gradient-to: #f0fdfa var(--tw-gradient-to-position); }
+
+.to-teal-600 { --tw-gradient-to: #0d9488 var(--tw-gradient-to-position); }
+
+.bg-clip-text { background-clip: text; }
+
+.p-4 { padding: 1rem; }
+
+.p-6 { padding: 1.5rem; }
+
+.p-3 { padding: 0.75rem; }
+
+.p-1\.5 { padding: 0.375rem; }
+
+.p-2 { padding: 0.5rem; }
+
+.px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+
+.px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+
+.py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+
+.py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+
+.py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+
+.px-1 { padding-left: 0.25rem; padding-right: 0.25rem; }
+
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+
+.pt-2 { padding-top: 0.5rem; }
+
+.text-center { text-align: center; }
+
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Cons=
+olas, "Liberation Mono", "Courier New", monospace; }
+
+.text-2xl { font-size: 1.5rem; line-height: 2rem; }
+
+.text-base { font-size: 1rem; line-height: 1.5rem; }
+
+.text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+
+.text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+
+.text-xs { font-size: 0.75rem; line-height: 1rem; }
+
+.font-bold { font-weight: 700; }
+
+.font-extrabold { font-weight: 800; }
+
+.font-medium { font-weight: 500; }
+
+.font-semibold { font-weight: 600; }
+
+.uppercase { text-transform: uppercase; }
+
+.italic { font-style: italic; }
+
+.leading-relaxed { line-height: 1.625; }
+
+.tracking-tight { letter-spacing: -0.025em; }
+
+.tracking-wider { letter-spacing: 0.05em; }
+
+.text-emerald-600 { --tw-text-opacity: 1; color: rgb(5 150 105 / var(--tw-t=
+ext-opacity, 1)); }
+
+.text-gray-500 { --tw-text-opacity: 1; color: rgb(107 114 128 / var(--tw-te=
+xt-opacity, 1)); }
+
+.text-gray-600 { --tw-text-opacity: 1; color: rgb(75 85 99 / var(--tw-text-=
+opacity, 1)); }
+
+.text-gray-700 { --tw-text-opacity: 1; color: rgb(55 65 81 / var(--tw-text-=
+opacity, 1)); }
+
+.text-gray-800 { --tw-text-opacity: 1; color: rgb(31 41 55 / var(--tw-text-=
+opacity, 1)); }
+
+.text-indigo-200 { --tw-text-opacity: 1; color: rgb(199 210 254 / var(--tw-=
+text-opacity, 1)); }
+
+.text-indigo-600 { --tw-text-opacity: 1; color: rgb(79 70 229 / var(--tw-te=
+xt-opacity, 1)); }
+
+.text-indigo-700 { --tw-text-opacity: 1; color: rgb(67 56 202 / var(--tw-te=
+xt-opacity, 1)); }
+
+.text-transparent { color: transparent; }
+
+.text-white { --tw-text-opacity: 1; color: rgb(255 255 255 / var(--tw-text-=
+opacity, 1)); }
+
+.text-amber-800 { --tw-text-opacity: 1; color: rgb(146 64 14 / var(--tw-tex=
+t-opacity, 1)); }
+
+.text-blue-800 { --tw-text-opacity: 1; color: rgb(30 64 175 / var(--tw-text=
+-opacity, 1)); }
+
+.text-green-700 { --tw-text-opacity: 1; color: rgb(21 128 61 / var(--tw-tex=
+t-opacity, 1)); }
+
+.text-indigo-800 { --tw-text-opacity: 1; color: rgb(55 48 163 / var(--tw-te=
+xt-opacity, 1)); }
+
+.text-purple-600 { --tw-text-opacity: 1; color: rgb(147 51 234 / var(--tw-t=
+ext-opacity, 1)); }
+
+.text-purple-700 { --tw-text-opacity: 1; color: rgb(126 34 206 / var(--tw-t=
+ext-opacity, 1)); }
+
+.text-purple-800 { --tw-text-opacity: 1; color: rgb(107 33 168 / var(--tw-t=
+ext-opacity, 1)); }
+
+.text-red-700 { --tw-text-opacity: 1; color: rgb(185 28 28 / var(--tw-text-=
+opacity, 1)); }
+
+.text-red-800 { --tw-text-opacity: 1; color: rgb(153 27 27 / var(--tw-text-=
+opacity, 1)); }
+
+.text-gray-400 { --tw-text-opacity: 1; color: rgb(156 163 175 / var(--tw-te=
+xt-opacity, 1)); }
+
+.text-green-400 { --tw-text-opacity: 1; color: rgb(74 222 128 / var(--tw-te=
+xt-opacity, 1)); }
+
+.text-green-800 { --tw-text-opacity: 1; color: rgb(22 101 52 / var(--tw-tex=
+t-opacity, 1)); }
+
+.shadow-lg { --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px=
+ rgb(0 0 0 / 0.1); --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-co=
+lor), 0 4px 6px -4px var(--tw-shadow-color); box-shadow: var(--tw-ring-offs=
+et-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); =
+}
+
+.shadow-sm { --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); --tw-shadow-colore=
+d: 0 1px 2px 0 var(--tw-shadow-color); box-shadow: var(--tw-ring-offset-sha=
+dow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); }
+
+.shadow-md { --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px r=
+gb(0 0 0 / 0.1); --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color)=
+, 0 2px 4px -2px var(--tw-shadow-color); box-shadow: var(--tw-ring-offset-s=
+hadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow); }
+
+.backdrop-blur-sm { --tw-backdrop-blur: blur(4px); backdrop-filter: var(--t=
+w-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) =
+var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdro=
+p-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-b=
+ackdrop-sepia); }
+
+.transition { transition-property: color, background-color, border-color, t=
+ext-decoration-color, fill, stroke, opacity, box-shadow, transform, filter,=
+ backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter; t=
+ransition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duratio=
+n: 150ms; }
+
+.transition-colors { transition-property: color, background-color, border-c=
+olor, text-decoration-color, fill, stroke, -webkit-text-decoration-color; t=
+ransition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duratio=
+n: 150ms; }
+
+.transition-all { transition-property: all; transition-timing-function: cub=
+ic-bezier(0.4, 0, 0.2, 1); transition-duration: 150ms; }
+
+.duration-200 { transition-duration: 200ms; }
+
+.hover\:bg-emerald-50:hover { --tw-bg-opacity: 1; background-color: rgb(236=
+ 253 245 / var(--tw-bg-opacity, 1)); }
+
+.hover\:bg-gray-50:hover { --tw-bg-opacity: 1; background-color: rgb(249 25=
+0 251 / var(--tw-bg-opacity, 1)); }
+
+.hover\:bg-indigo-50:hover { --tw-bg-opacity: 1; background-color: rgb(238 =
+242 255 / var(--tw-bg-opacity, 1)); }
+
+.hover\:from-indigo-700:hover { --tw-gradient-from: #4338ca var(--tw-gradie=
+nt-from-position); --tw-gradient-to: rgb(67 56 202 / 0) var(--tw-gradient-t=
+o-position); --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradien=
+t-to); }
+
+.hover\:from-emerald-700:hover { --tw-gradient-from: #047857 var(--tw-gradi=
+ent-from-position); --tw-gradient-to: rgb(4 120 87 / 0) var(--tw-gradient-t=
+o-position); --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradien=
+t-to); }
+
+.hover\:to-purple-700:hover { --tw-gradient-to: #7e22ce var(--tw-gradient-t=
+o-position); }
+
+.hover\:to-teal-700:hover { --tw-gradient-to: #0f766e var(--tw-gradient-to-=
+position); }
+
+.hover\:text-emerald-800:hover { --tw-text-opacity: 1; color: rgb(6 95 70 /=
+ var(--tw-text-opacity, 1)); }
+
+.hover\:text-indigo-600:hover { --tw-text-opacity: 1; color: rgb(79 70 229 =
+/ var(--tw-text-opacity, 1)); }
+
+.hover\:text-indigo-800:hover { --tw-text-opacity: 1; color: rgb(55 48 163 =
+/ var(--tw-text-opacity, 1)); }
+
+.hover\:text-blue-600:hover { --tw-text-opacity: 1; color: rgb(37 99 235 / =
+var(--tw-text-opacity, 1)); }
+
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+  .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+  .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0px, 1fr)); }
+}
+
+@media (min-width: 768px) {
+  .md\:mt-0 { margin-top: 0px; }
+  .md\:flex-row { flex-direction: row; }
+  .md\:text-left { text-align: left; }
+}
+------MultipartBoundary--TEHffXRlpciZjHpGQO0ceIBatOAngrAFj2EdbstvHQ------
